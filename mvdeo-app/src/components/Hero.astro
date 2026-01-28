@@ -1,0 +1,133 @@
+---
+import eventos from "../data/eventos.json";
+// Featured events for bento grid (first 4)
+const featuredEvents = eventos.slice(0, 4);
+
+---
+        
+        
+        <!-- Hero Section with Bento Grid -->
+        <section class="py-12 sm:py-16 lg:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Intro Text -->
+                <div class="text-center mb-12 animate-fade-in-up">
+                    <h1
+                        class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-4"
+                    >
+                        Descubrí qué está pasando
+                    </h1>
+                    <p class="text-xl text-gray-500 max-w-2xl mx-auto">
+                        Todos los eventos de Uruguay en un solo lugar. Música,
+                        teatro, deportes y más.
+                    </p>
+                </div>
+
+                <!-- Bento Grid -->
+                <div
+                    class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6"
+                >
+                    <!-- Large Featured Card (spans 2 cols and 2 rows) -->
+                    <a
+                        href={featuredEvents[0].url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="bento-card md:col-span-2 md:row-span-2 relative group animate-fade-in-up overflow-hidden"
+                        style={`background-image: url('${featuredEvents[0].imagen}'); background-size: cover; background-position: center;`}
+                    >
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"
+                        >
+                        </div>
+                        <div
+                            class="relative z-10 h-full min-h-[300px] md:min-h-[500px] flex flex-col justify-end p-6"
+                        >
+                            <span class="badge badge-musica mb-3 self-start"
+                                >Destacado</span
+                            >
+                            <h2
+                                class="font-heading text-2xl md:text-3xl font-bold text-white mb-2 group-hover:text-indigo-200 transition-colors"
+                            >
+                                {featuredEvents[0].titulo}
+                            </h2>
+                            <p
+                                class="text-white/80 text-sm flex items-center gap-2"
+                            >
+                                <svg
+                                    class="w-4 h-4"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                                    ></path>
+                                </svg>
+                                {featuredEvents[0].fecha}
+                            </p>
+                        </div>
+                    </a>
+
+                    <!-- Top right card -->
+                    <a
+                        href={featuredEvents[1].url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="bento-card lg:col-span-2 relative group animate-fade-in-up animate-delay-100 overflow-hidden"
+                        style={`background-image: url('${featuredEvents[1].imagen}'); background-size: cover; background-position: center;`}
+                    >
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"
+                        >
+                        </div>
+                        <div
+                            class="relative z-10 h-full min-h-[220px] flex flex-col justify-end p-5"
+                        >
+                            <span
+                                class="badge bg-white/90 backdrop-blur-sm text-gray-700 mb-2 self-start text-xs"
+                            >
+                                {featuredEvents[1].categoria}
+                            </span>
+                            <h3
+                                class="font-heading font-semibold text-white text-lg leading-tight line-clamp-2 group-hover:text-indigo-200 transition-colors"
+                            >
+                                {featuredEvents[1].titulo}
+                            </h3>
+                            <p class="text-white/70 text-xs mt-1">
+                                {featuredEvents[1].fecha}
+                            </p>
+                        </div>
+                    </a>
+
+                    <!-- Bottom two cards -->
+                    {
+                        featuredEvents
+                            .slice(2, 4)
+                            .map((evento: any, index: number) => (
+                                <a
+                                    href={evento.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class={`bento-card relative group animate-fade-in-up animate-delay-${(index + 2) * 100} overflow-hidden`}
+                                    style={`background-image: url('${evento.imagen}'); background-size: cover; background-position: center;`}
+                                >
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+                                    <div class="relative z-10 h-full min-h-[220px] flex flex-col justify-end p-5">
+                                        <span class="badge bg-white/90 backdrop-blur-sm text-gray-700 mb-2 self-start text-xs">
+                                            {evento.categoria}
+                                        </span>
+                                        <h3 class="font-heading font-semibold text-white text-lg leading-tight line-clamp-2 group-hover:text-indigo-200 transition-colors">
+                                            {evento.titulo}
+                                        </h3>
+                                        <p class="text-white/70 text-xs mt-1">
+                                            {evento.fecha}
+                                        </p>
+                                    </div>
+                                </a>
+                            ))
+                    }
+                </div>
+            </div>
+        </section>

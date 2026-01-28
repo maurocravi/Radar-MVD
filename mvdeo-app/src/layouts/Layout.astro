@@ -1,0 +1,29 @@
+---
+import "../styles/global.css";
+import "@fontsource/space-grotesk";
+import "@fontsource/inter";
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/radar-icono.svg" />
+		<link rel="icon" href="/radar-icono.ico" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Radar MVD</title>
+	</head>
+	<body>
+		<slot />
+	</body>
+</html>
+
+<style>
+	html,
+	body {
+		margin: 0;
+		width: 100%;
+		height: 100%;
+	}
+</style>

@@ -1,0 +1,59 @@
+---
+import eventos from "../data/eventos.json";
+import EventCard from "./EventCard.astro";
+// Rest of events for grid (next 20)
+const displayEvents = eventos.slice(4, 24);
+---
+
+
+        <!-- Events Grid -->
+        <main id="eventos" class="py-12 sm:py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2
+                    class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mb-8"
+                >
+                    Próximos eventos
+                </h2>
+
+                <div
+                    id="eventsGrid"
+                    class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+                >
+                    {
+                        displayEvents.map((evento: any) => (
+                            <EventCard
+                                titulo={evento.titulo}
+                                fecha={evento.fecha}
+                                url={evento.url}
+                                imagen={evento.imagen}
+                                origen={evento.origen}
+                                categoria={evento.categoria}
+                                lugar_detallado={evento.lugar_detallado}
+                            />
+                        ))
+                    }
+                </div>
+
+                <!-- Load More Button -->
+                <div class="mt-12 text-center">
+                    <button
+                        id="loadMore"
+                        class="inline-flex items-center gap-2 px-8 py-4 bg-gray-900 hover:bg-gray-800 text-white rounded-full font-medium transition-all hover:scale-105"
+                    >
+                        Cargar más eventos
+                        <svg
+                            class="w-5 h-5"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24"
+                        >
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </main>

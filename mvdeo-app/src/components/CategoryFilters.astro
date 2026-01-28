@@ -1,0 +1,31 @@
+---
+import eventos from "../data/eventos.json";
+// Get unique categories for filtering
+const allCategories = [...new Set(eventos.map((e: any) => e.categoria))].sort();
+---
+
+<!-- Category Filters -->
+        <section id="categorias" class="py-8 border-y border-gray-100 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div
+                    class="flex items-center gap-3 overflow-x-auto pb-2 scrollbar-hide"
+                >
+                    <button
+                        data-category="all"
+                        class="filter-pill active flex-shrink-0"
+                    >
+                        Todos
+                    </button>
+                    {
+                        allCategories.map((cat) => (
+                            <button
+                                data-category={cat}
+                                class="filter-pill flex-shrink-0"
+                            >
+                                {cat}
+                            </button>
+                        ))
+                    }
+                </div>
+            </div>
+        </section>

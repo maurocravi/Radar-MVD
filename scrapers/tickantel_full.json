@@ -286,6 +286,17 @@
         "condiciones_especiales": "Ingreso a sala: 30 minutos previos a la función"
     },
     {
+        "titulo": "Un poco de ruido",
+        "fecha": "20 mar 2026",
+        "url": "https://tickantel.com.uy/inicio/alta_demanda/40020180/espectaculo/Un%20poco%20de%20ruido",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020180/700x390(1).png",
+        "origen": "Tickantel",
+        "categoria": "Música",
+        "fecha_detalle": "20/03/2026",
+        "lugar_detallado": "Antel Arena",
+        "condiciones_especiales": "✍️ Dadas las condiciones generales del espectáculo, los menores de 15 años deberán ingresar acompañados de un mayor responsable. Hasta 2 años inclusive ingresan gratis.\n\n🎟️ Recuerde que las entradas no tienen cambio ni devolución."
+    },
+    {
         "titulo": "Banda Sabinera",
         "fecha": "24 mar 2026",
         "url": "https://tickantel.com.uy/inicio/espectaculo/40020179/espectaculo/Banda%20Sabinera",
@@ -321,7 +332,7 @@
     {
         "titulo": "Sebastián YatraEntre Tanta Gente Tour",
         "fecha": "11 abr 2026",
-        "url": "https://tickantel.com.uy/inicio/alta_demanda/40019981/espectaculo/Sebasti%C3%A1n%20Yatra",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40019981/espectaculo/Sebasti%C3%A1n%20Yatra",
         "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40019981/700x390_1_Yatra.png",
         "origen": "Tickantel",
         "categoria": "Música",
@@ -344,7 +355,7 @@
         "titulo": "Gala Inaugural - Los Planetas",
         "fecha": "15 abr 2026",
         "url": "https://tickantel.com.uy/inicio/espectaculo/40020045/espectaculo/Gala%20Inaugural%20-%20Los%20Planetas",
-        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020045/700x390_banner_web_generico_TS.png",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020045/BANNER_TICKANTEL_OFM_GALA_INAGURAL_700x390.jpg",
         "origen": "Tickantel",
         "categoria": "Música",
         "fecha_detalle": "15/04/2026",
@@ -372,6 +383,17 @@
         "fecha_detalle": "16/04/2026",
         "lugar_detallado": "Antel Arena",
         "condiciones_especiales": "❗​ Evento postergado ❗​\n\n👉​ Debido a cambios en la programación, el show de Paulo Londra tendrá nueva fecha: 16 de abril de 2026.\n\n🎟️​ Todos los tickets siguen siendo válidos para la nueva fecha sin necesidad de cambio alguno.\n\n👉​Ver en Info del evento políticas de devolución.\n\n✍️​ ​Política de menores: hasta dos años ingresan gratis."
+    },
+    {
+        "titulo": "Desde el hondo BAJOFONDO Lamaison Ferrés",
+        "fecha": "17 abr 2026",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020173/espectaculo/Desde%20el%20hondo%20BAJOFONDO%20Lamaison%20Ferr%C3%A9s",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020173/Banner.jpg",
+        "origen": "Tickantel",
+        "categoria": "Música",
+        "fecha_detalle": "17/04/2026",
+        "lugar_detallado": "Sala Zitarrosa",
+        "condiciones_especiales": ""
     },
     {
         "titulo": "Terapia de Murga",
@@ -420,7 +442,7 @@
     {
         "titulo": "Buenos Muchachos",
         "fecha": "del 24 abr 2026 al 25 abr 2026",
-        "url": "https://tickantel.com.uy/inicio/alta_demanda/40020024/espectaculo/Buenos%20Muchachos",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020024/espectaculo/Buenos%20Muchachos",
         "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020024/bm-tdv-2026-700x390-24,25.jpg",
         "origen": "Tickantel",
         "categoria": "Música",
@@ -453,7 +475,7 @@
     {
         "titulo": "Milo JTour La vida era más corta",
         "fecha": "del 25 abr 2026 al 26 abr 2026",
-        "url": "https://tickantel.com.uy/inicio/alta_demanda/40020021/espectaculo/Milo%20J",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020021/espectaculo/Milo%20J",
         "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020021/MiloJ_BANNER_700x390_nueva_función.jpg",
         "origen": "Tickantel",
         "categoria": "Música",
@@ -476,7 +498,7 @@
         "titulo": "La Filarmónica Noches Blancas",
         "fecha": "29 abr 2026",
         "url": "https://tickantel.com.uy/inicio/espectaculo/40020048/espectaculo/La%20Filarm%C3%B3nica%20Noches%20Blancas",
-        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020048/700x390_banner_web_generico_TS.png",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020048/BANNER_TICKANTEL_OFM_NOCHES_BALNCAS_700x390(1).jpg",
         "origen": "Tickantel",
         "categoria": "Música",
         "fecha_detalle": "29/04/2026",
@@ -486,7 +508,7 @@
     {
         "titulo": "Soda Stereo",
         "fecha": "02 may 2026",
-        "url": "https://tickantel.com.uy/inicio/alta_demanda/40019950/espectaculo/Soda%20Stereo",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40019950/espectaculo/Soda%20Stereo",
         "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40019950/BANNER_SODA_STEREO.png",
         "origen": "Tickantel",
         "categoria": "Música",
@@ -508,7 +530,7 @@
     {
         "titulo": "Air Supply",
         "fecha": "14 may 2026",
-        "url": "https://tickantel.com.uy/inicio/alta_demanda/40019976/espectaculo/Air%20Supply",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40019976/espectaculo/Air%20Supply",
         "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40019976/AirSupply_2025_uruguay-Antel-700x390px.jpg",
         "origen": "Tickantel",
         "categoria": "Música",
@@ -519,7 +541,7 @@
     {
         "titulo": "Fito PáezSale el Sol Tour",
         "fecha": "15 may 2026",
-        "url": "https://tickantel.com.uy/inicio/alta_demanda/40020099/espectaculo/Fito%20P%C3%A1ez",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020099/espectaculo/Fito%20P%C3%A1ez",
         "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020099/Fito.jpg",
         "origen": "Tickantel",
         "categoria": "Música",
@@ -553,7 +575,7 @@
         "titulo": "Gala de Tango - Homenaje a Pugliese",
         "fecha": "29 may 2026",
         "url": "https://tickantel.com.uy/inicio/espectaculo/40020050/espectaculo/Gala%20de%20Tango%20-%20Homenaje%20a%20Pugliese",
-        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020050/700x390_banner_web_generico_TS.png",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020050/BANNER_TICKANTEL_OFM_GALAS_TANGO_MAYO_700x390.jpg",
         "origen": "Tickantel",
         "categoria": "Música",
         "fecha_detalle": "29/05/2026",
@@ -586,7 +608,7 @@
         "titulo": "La Filarmónica - Mozart y Schubert En La Noche",
         "fecha": "10 jun 2026",
         "url": "https://tickantel.com.uy/inicio/espectaculo/40020051/espectaculo/La%20Filarm%C3%B3nica%20-%20Mozart%20y%20Schubert%20En%20La%20Noche",
-        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020051/700x390_banner_web_generico_TS.png",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020051/mozart_700x390.jpg",
         "origen": "Tickantel",
         "categoria": "Música",
         "fecha_detalle": "10/06/2026",
@@ -608,7 +630,7 @@
         "titulo": "La Filarmónica - Beethoven #1",
         "fecha": "24 jun 2026",
         "url": "https://tickantel.com.uy/inicio/espectaculo/40020052/espectaculo/La%20Filarm%C3%B3nica%20-%20Beethoven%20%231",
-        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020052/700x390_banner_web_generico_TS.png",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020052/beethoven_700x390.jpg",
         "origen": "Tickantel",
         "categoria": "Música",
         "fecha_detalle": "24/06/2026",
@@ -627,9 +649,31 @@
         "condiciones_especiales": ""
     },
     {
+        "titulo": "La K´onga",
+        "fecha": "08 ago 2026",
+        "url": "https://tickantel.com.uy/inicio/alta_demanda/40020158/espectaculo/La%20K%C2%B4onga",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020158/700x390.png",
+        "origen": "Tickantel",
+        "categoria": "Música",
+        "fecha_detalle": "08/08/2026",
+        "lugar_detallado": "Antel Arena",
+        "condiciones_especiales": "✍️ Dadas las condiciones generales del espectáculo, los menores de 15 años deberán ingresar acompañados de un mayor responsable. Hasta 3 años inclusive ingresan gratis.\n\n🎟️ Recuerde que las entradas no tienen cambio ni devolución."
+    },
+    {
+        "titulo": "OFM Gala Aniversario Del Teatro Solís",
+        "fecha": "19 ago 2026",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020113/espectaculo/OFM%20Gala%20Aniversario%20Del%20Teatro%20Sol%C3%ADs",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020113/BANNER_TICKANTEL_OFM_GALA_170o_ANIVERSARIO_DEL_TEATRO_SOLÍS_700x390.jpg",
+        "origen": "Tickantel",
+        "categoria": "Música",
+        "fecha_detalle": "19/08/2026",
+        "lugar_detallado": "Teatro Solís",
+        "condiciones_especiales": ""
+    },
+    {
         "titulo": "Kany GarcíaTour 2026",
         "fecha": "21 ago 2026",
-        "url": "https://tickantel.com.uy/inicio/alta_demanda/40020038/espectaculo/Kany%20Garc%C3%ADa",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020038/espectaculo/Kany%20Garc%C3%ADa",
         "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020038/BANNER_KANY.jpg",
         "origen": "Tickantel",
         "categoria": "Música",
@@ -638,13 +682,57 @@
         "condiciones_especiales": "✍️ Dadas las condiciones generales del espectáculo, los menores de 15 años deberán ingresar acompañados de un mayor responsable. Todos los menores pagan.\n\n🎟️ Recuerde que las entradas no tienen cambio ni devolución."
     },
     {
+        "titulo": "OFM Gala Mozart",
+        "fecha": "16 sept 2026",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020114/espectaculo/OFM%20Gala%20Mozart",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020114/BANNER_TICKANTEL_OFM_GALA_MOZART_700x390(1).jpg",
+        "origen": "Tickantel",
+        "categoria": "Música",
+        "fecha_detalle": "16/09/2026",
+        "lugar_detallado": "Teatro Solís",
+        "condiciones_especiales": ""
+    },
+    {
+        "titulo": "OFM Tchaikovsky en Primavera",
+        "fecha": "07 oct 2026",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020115/espectaculo/OFM%20Tchaikovsky%20en%20Primavera",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020115/BANNER_TICKANTEL_TCHAIKOVSKY_EN_PRIMAVERA_700x390.jpg",
+        "origen": "Tickantel",
+        "categoria": "Música",
+        "fecha_detalle": "07/10/2026",
+        "lugar_detallado": "Teatro Solís",
+        "condiciones_especiales": ""
+    },
+    {
+        "titulo": "OFM La Dolce Vita",
+        "fecha": "21 oct 2026",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020116/espectaculo/OFM%20La%20Dolce%20Vita",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020116/BANNER_TICKANTEL_LA_DOLCE_VITA_700x390.jpg",
+        "origen": "Tickantel",
+        "categoria": "Música",
+        "fecha_detalle": "21/10/2026",
+        "lugar_detallado": "Teatro Solís",
+        "condiciones_especiales": ""
+    },
+    {
+        "titulo": "OFM Canto del Cisne",
+        "fecha": "11 nov 2026",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020117/espectaculo/OFM%20Canto%20del%20Cisne",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020117/BANNER_CANTO_DEL_CISNE_700x390.jpg",
+        "origen": "Tickantel",
+        "categoria": "Música",
+        "fecha_detalle": "11/11/2026",
+        "lugar_detallado": "Teatro Solís",
+        "condiciones_especiales": ""
+    },
+    {
         "titulo": "El lugar donde nacen las olas",
-        "fecha": "del 29 ene 2026 al 01 feb 2026",
+        "fecha": "hasta el 01 feb 2026",
         "url": "https://tickantel.com.uy/inicio/espectaculo/40020030/espectaculo/El%20lugar%20donde%20nacen%20las%20olas",
         "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020030/TS_VS_OLAS_TICKANTEL_700X390.jpg",
         "origen": "Tickantel",
         "categoria": "Teatro",
-        "fecha_detalle": "del 29/01/2026 al 01/02/2026",
+        "fecha_detalle": "hasta el 01/02/2026",
         "lugar_detallado": "Teatro Solís",
         "condiciones_especiales": ""
     },
@@ -748,6 +836,28 @@
         "condiciones_especiales": "Duración: 1 hora 30 minutos, sin intervalos.\n\nUna vez que comienza la función no se permite el ingreso a la sala.\n\nNo se realizan cambios y/o devoluciones de localidades."
     },
     {
+        "titulo": "Ellas en la Delmira x 4 Solís Web",
+        "fecha": "hasta el 29 mar 2026",
+        "url": "https://tickantel.com.uy/inicio/abono/40000716/abono/Ellas%20en%20la%20Delmira%20x%204%20Sol%C3%ADs%20Web",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/AbonoEspectaculos/40000716/700x390 banner web generico TS.png",
+        "origen": "Tickantel",
+        "categoria": "Teatro",
+        "fecha_detalle": "hasta el 29/03/2026",
+        "lugar_detallado": "Teatro Solís",
+        "condiciones_especiales": ""
+    },
+    {
+        "titulo": "Ellas en la Delmira x 2 Solís Web",
+        "fecha": "hasta el 29 mar 2026",
+        "url": "https://tickantel.com.uy/inicio/abono/40000711/abono/Ellas%20en%20la%20Delmira%20x%202%20Sol%C3%ADs%20Web",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/AbonoEspectaculos/40000711/700x390 banner web generico TS.png",
+        "origen": "Tickantel",
+        "categoria": "Teatro",
+        "fecha_detalle": "hasta el 29/03/2026",
+        "lugar_detallado": "Teatro Solís",
+        "condiciones_especiales": ""
+    },
+    {
         "titulo": "Yo soy Fedra",
         "fecha": "del 12 mar 2026 al 15 mar 2026",
         "url": "https://tickantel.com.uy/inicio/espectaculo/40020047/espectaculo/Yo%20soy%20Fedra",
@@ -836,37 +946,15 @@
         "condiciones_especiales": ""
     },
     {
-        "titulo": "Urunday vs NacionalCancha de Urunday",
-        "fecha": "27 ene 2026",
-        "url": "https://tickantel.com.uy/inicio/espectaculo/40020142/espectaculo/LUB%20-%20Urunday%20vs%20Nacional",
-        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020142/URUNDAY_NACIONAL.jpg",
+        "titulo": "Complejo Miramar",
+        "fecha": "30 may 2026",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020200/espectaculo/Complejo%20Miramar",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020200/banner_generico_florencio_s.jpg",
         "origen": "Tickantel",
-        "categoria": "Deportes",
-        "fecha_detalle": "27/01/2026",
-        "lugar_detallado": "",
-        "condiciones_especiales": "Partido sin público visitante.\n\nPolítica de menores: hasta 10 años inclusive gratis."
-    },
-    {
-        "titulo": "Aguada vs PeñarolCancha de Aguada",
-        "fecha": "27 ene 2026",
-        "url": "https://tickantel.com.uy/inicio/espectaculo/40020175/espectaculo/LUB%20-%20Aguada%20vs%20Pe%C3%B1arol",
-        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020175/AGUADA_PEN.jpg",
-        "origen": "Tickantel",
-        "categoria": "Deportes",
-        "fecha_detalle": "27/01/2026",
-        "lugar_detallado": "",
-        "condiciones_especiales": "Partido sin público visitante.\n\nPolítica de menores: hasta 11 años inclusive gratis en sector tribuna general. En cualquier otra tribuna deben abonar la entrada."
-    },
-    {
-        "titulo": "Unión Atlética vs BiguáCancha de Unión Atlética",
-        "fecha": "29 ene 2026",
-        "url": "https://tickantel.com.uy/inicio/espectaculo/40020193/espectaculo/LUB%20-%20Uni%C3%B3n%20Atl%C3%A9tica%20vs%20Bigu%C3%A1",
-        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020193/UN_AT_BIGUA.jpg",
-        "origen": "Tickantel",
-        "categoria": "Deportes",
-        "fecha_detalle": "29/01/2026",
-        "lugar_detallado": "",
-        "condiciones_especiales": "Política de menores: hasta 11 años inclusive ingresan gratis."
+        "categoria": "Teatro",
+        "fecha_detalle": "30/05/2026",
+        "lugar_detallado": "Centro Cultural Florencio Sánchez",
+        "condiciones_especiales": "Política de menores: hasta 5 años inclusive gratis."
     },
     {
         "titulo": "Peñarol vs GoesPalacio Peñarol",
@@ -878,6 +966,39 @@
         "fecha_detalle": "30/01/2026",
         "lugar_detallado": "",
         "condiciones_especiales": "Venta exclusiva para socios Basket, socios Vitalicios y socios CAP.\n\nCompromiso de conducta y responsabilidad: Acceda aquí\n\nPolítica de menores: hasta 10 años inclusive ingresan gratis."
+    },
+    {
+        "titulo": "Welcome vs AguadaCancha de Welcome",
+        "fecha": "30 ene 2026",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020185/espectaculo/LUB%20-%20Welcome%20vs%20Aguada",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020185/WEL_AGUADA.jpg",
+        "origen": "Tickantel",
+        "categoria": "Deportes",
+        "fecha_detalle": "30/01/2026",
+        "lugar_detallado": "",
+        "condiciones_especiales": "Partido sin público visitante.\n\nPolítica de menores: hasta 11 años inclusive ingresan gratis."
+    },
+    {
+        "titulo": "Malvín vs UrundayCancha de Malvín",
+        "fecha": "30 ene 2026",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020186/espectaculo/LUB%20-%20Malv%C3%ADn%20vs%20Urunday",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020186/MAL_URUNDAY.jpg",
+        "origen": "Tickantel",
+        "categoria": "Deportes",
+        "fecha_detalle": "30/01/2026",
+        "lugar_detallado": "",
+        "condiciones_especiales": "Política de menores: hasta 10 años inclusive gratis."
+    },
+    {
+        "titulo": "Hebraica vs NacionalCancha de Larre Borges",
+        "fecha": "30 ene 2026",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40020190/espectaculo/LUB%20-%20Hebraica%20vs%20Nacional",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020190/HEBRAICA_NAC.jpg",
+        "origen": "Tickantel",
+        "categoria": "Deportes",
+        "fecha_detalle": "30/01/2026",
+        "lugar_detallado": "",
+        "condiciones_especiales": "Política de menores: hasta 12 años inclusive gratis."
     },
     {
         "titulo": "Rugby Sevens: HSBC SVNS2 - MVD",
@@ -946,17 +1067,6 @@
         "condiciones_especiales": ""
     },
     {
-        "titulo": "Espectáculo de Capacitación",
-        "fecha": "31 dic 2026",
-        "url": "https://tickantel.com.uy/inicio/alta_demanda/40005598/espectaculo/Espect%C3%A1culo%20de%20Capacitaci%C3%B3n",
-        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40005598/PRUEBA_SOLÍS_700X390.jpg",
-        "origen": "Tickantel",
-        "categoria": "Otros",
-        "fecha_detalle": "31/12/2026",
-        "lugar_detallado": "Torre de las Telecomunicaciones",
-        "condiciones_especiales": "💳 Preventa  hasta el 25/09."
-    },
-    {
         "titulo": "Museo FigariEnero",
         "fecha": "Ver fecha",
         "url": "https://tickantel.com.uy/inicio/espectaculo/40016226/espectaculo/Museo%20Figari",
@@ -1012,17 +1122,6 @@
         "condiciones_especiales": "→ Venta exclusiva a no residentes | Foreigners sale only.\n\n→ Apertura Mié-Dom | Doors open Wed-Sun: 12:00\n\n→ Clausura Mié-Dom | Doors close Wed-Sun: 17:45\n\n→ A las salas de planta alta se accede únicamente por escalera | Upstairs rooms accessed by stairs only.\n\n→ Política de menores: hasta 10 años inclusive ingresan gratis | Children's policy: free admission up to 10 years old."
     },
     {
-        "titulo": "Espacio de Arte ContemporáneoEnero",
-        "fecha": "Ver fecha",
-        "url": "https://tickantel.com.uy/inicio/espectaculo/40016210/espectaculo/Espacio%20de%20Arte%20Contempor%C3%A1neo",
-        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40016210/EAC-700x390px.jpg",
-        "origen": "Tickantel",
-        "categoria": "Otros",
-        "fecha_detalle": "",
-        "lugar_detallado": "",
-        "condiciones_especiales": "→ Venta exclusiva para extranjeros | Foreigners sale only.\n\n→ Apertura: 13:00 Mié-Sáb / 11:00 Dom | Doors open: 13:00 Wed-Sat / 11:00 Sun\n\n→ Clausura: 18:45 Mié-Sáb / 16:45 Dom | Doors close: 18:45 Wed-Sat / 16:45 Sun\n\n→ Política de menores: hasta 10 años inclusive ingresan gratis | Children's policy: free admission up to 10 years old.\n\nAbono | All museums access"
-    },
-    {
         "titulo": "Museo de Artes DecorativasEnero",
         "fecha": "Ver fecha",
         "url": "https://tickantel.com.uy/inicio/espectaculo/40016224/espectaculo/Museo%20de%20Artes%20Decorativas",
@@ -1032,6 +1131,28 @@
         "fecha_detalle": "",
         "lugar_detallado": "",
         "condiciones_especiales": "→ Venta exclusiva para no residentes | Foreigners sale only\n\n→ Apertura | Doors open: 12:30\n\n→ Clausura | Doors close: 17:15\n\n→ Política de menores: hasta 10 años inclusive ingresan gratis | Children's policy: free admission up to 10 years old.\n\nAbono | All museums access"
+    },
+    {
+        "titulo": "MHN Circuito CasaquintasEnero",
+        "fecha": "Ver fecha",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40016230/espectaculo/MHN%20Circuito%20Casaquintas",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40016230/MHN-Circuito_Casaquintas-700x390.jpg",
+        "origen": "Tickantel",
+        "categoria": "Otros",
+        "fecha_detalle": "",
+        "lugar_detallado": "",
+        "condiciones_especiales": "→ Venta exclusiva a no residentes | Foreigners sale only.\n\nCasa Batlle y Ordóñez\n\n→ Apertura Mar-Sáb | Doors open Tue-Sat: 11:00\n\n→ Clausura Mar-Sáb | Doors close Tue-Sat: 16:45\n\nCasa Luis A. de Herrera\n\n→ Apertura Mié-Dom | Doors open Wed-Sun: 12:00\n\n→ Clausura Mié-Dom | Doors close Wed-Sun: 17:45\n\n→ A las salas de planta alta se accede únicamente por escalera | Upstairs rooms accessed by stairs only."
+    },
+    {
+        "titulo": "Museo de Artes VisualesEnero",
+        "fecha": "Ver fecha",
+        "url": "https://tickantel.com.uy/inicio/espectaculo/40016225/espectaculo/Museo%20de%20Artes%20Visuales",
+        "imagen": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40016225/MNAV-700x390px.jpg",
+        "origen": "Tickantel",
+        "categoria": "Otros",
+        "fecha_detalle": "",
+        "lugar_detallado": "",
+        "condiciones_especiales": "→ Venta exclusiva para no residentes | Foreigners sale only.\n\n→ Apertura | Doors open: 13:00\n\n→ Clausura | Doors close: 19:45\n\n→ Política de menores: hasta 10 años inclusive ingresan gratis | Children's policy: free admission up to 10 years old.\n\nAbono | All museums access"
     },
     {
         "titulo": "Abono Museos",

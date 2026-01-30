@@ -20,86 +20,6 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "ÑU EN SUVD",
-        "fecha": "Martes 27 de Enero & 2 más",
-        "url": "https://redtickets.uy/evento/NU-EN-SUVD/24309/",
-        "imagen": "https://files.redtickets.uy/imagenes/9f2c6772-ea58-4a80-8794-2382e8655642_Event_24309.jpg",
-        "origen": "RedTickets",
-        "categoria": "Música",
-        "lugar_detallado": "Sociedad Urbana Villa Dolores",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "ZORRITO VON & Los Gustocks / Cumple 60 ¡Noche Sorpresa!",
-        "fecha": "Martes 27 de Enero",
-        "url": "https://redtickets.uy/evento/ZORRITO-VON--Los-Gustocks--Cumple-60-Noche-Sorpresa/25935/",
-        "imagen": "https://files.redtickets.uy/imagenes/3c4c582b-6aab-4b8a-9225-db1ed7adcdac_Event_25935.jpg",
-        "origen": "RedTickets",
-        "categoria": "Música",
-        "lugar_detallado": "Medio y Medio",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "NITO MESTRE l Punta del Este",
-        "fecha": "Martes 27 de Enero",
-        "url": "https://redtickets.uy/evento/NITO-MESTRE-l-Punta-del-Este/26101/",
-        "imagen": "https://files.redtickets.uy/imagenes/03ff1f80-f092-49a1-9157-70216e1c83a0_Event_26101.jpg",
-        "origen": "RedTickets",
-        "categoria": "Música",
-        "lugar_detallado": "Pueblo Narakan",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "Ciclo Patio Adentro 2026 - Mateo Otonello Trío con Javier Malosetti y Augusto Durañona",
-        "fecha": "Miércoles 28 de Enero",
-        "url": "https://redtickets.uy/evento/Ciclo-Patio-Adentro-2026--Mateo-Otonello-Trio-con-Javier-Malosetti-y-Augusto-Duranona/26210/",
-        "imagen": "https://files.redtickets.uy/imagenes/748e3953-d0e1-4c79-bd00-683df66d25ff_Event_26210.jpg",
-        "origen": "RedTickets",
-        "categoria": "Música",
-        "lugar_detallado": "Bar La Onda",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "M&G Cuarteto de Nos - Viña del Mar, Chile 29/01",
-        "fecha": "Jueves 29 de Enero",
-        "url": "https://redtickets.uy/evento/MG-Cuarteto-de-Nos--Vina-del-Mar-Chile-2901/26008/",
-        "imagen": "https://files.redtickets.uy/imagenes/13f75696-a0fe-46ef-bcff-5c307f8fbe7b_Event_26008.jpg",
-        "origen": "RedTickets",
-        "categoria": "Música",
-        "lugar_detallado": "Teatro Municipal de Viña del Mar - Plaza Vergara",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "Antonio Sanguinetti en Estación Atlántida",
-        "fecha": "Jueves 29 de Enero",
-        "url": "https://redtickets.uy/evento/Antonio-Sanguinetti-en-Estacion-Atlantida/26992/",
-        "imagen": "https://files.redtickets.uy/imagenes/bcfb9237-6764-4b39-a64d-6a7a441c68d9_Event_26992.jpg",
-        "origen": "RedTickets",
-        "categoria": "Música",
-        "lugar_detallado": "Estación Atlantida Resto Pub",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "COLONIA SUNSET - DARKSIDERS -Tributo a Pink Floyd",
-        "fecha": "Jueves 29 de Enero",
-        "url": "https://redtickets.uy/evento/COLONIA-SUNSET--DARKSIDERS-Tributo-a-Pink-Floyd/26410/",
-        "imagen": "https://files.redtickets.uy/imagenes/b1ebfa5b-6491-4892-b872-813dffe4536b_Event_0.jpg",
-        "origen": "RedTickets",
-        "categoria": "Música",
-        "lugar_detallado": "Centro Cultural Bastión del Carmen",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "KEVIN JOHANSEN & LINIERS",
-        "fecha": "Jueves 29 de Enero & 1 más",
-        "url": "https://redtickets.uy/evento/KEVIN-JOHANSEN--LINIERS/25936/",
-        "imagen": "https://files.redtickets.uy/imagenes/b7667811-3c6b-4746-803d-0dbdea385d07_Event_25936.jpg",
-        "origen": "RedTickets",
-        "categoria": "Música",
-        "lugar_detallado": "Medio y Medio",
-        "descripcion_completa": ""
-    },
-    {
         "titulo": "M&G Cuarteto de Nos - Viña del Mar, Chile 30/01",
         "fecha": "Viernes 30 de Enero",
         "url": "https://redtickets.uy/evento/MG-Cuarteto-de-Nos--Vina-del-Mar-Chile-3001/26009/",
@@ -107,6 +27,16 @@
         "origen": "RedTickets",
         "categoria": "Música",
         "lugar_detallado": "Teatro Municipal de Viña del Mar - Plaza Vergara",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "WALTER SIDOTTI & BARBAZUL - 30/1 - Live Era",
+        "fecha": "Viernes 30 de Enero",
+        "url": "https://redtickets.uy/evento/WALTER-SIDOTTI--BARBAZUL--301--Live-Era/26312/",
+        "imagen": "https://files.redtickets.uy/imagenes/f4c3448a-7751-4174-bf8c-9c3833101dae_Event_0.jpg",
+        "origen": "RedTickets",
+        "categoria": "Música",
+        "lugar_detallado": "Live Era",
         "descripcion_completa": ""
     },
     {
@@ -120,13 +50,23 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "WALTER SIDOTTI & BARBAZUL - 30/1 - Live Era",
+        "titulo": "Show de StandUp en Bulevar Bar",
         "fecha": "Viernes 30 de Enero",
-        "url": "https://redtickets.uy/evento/WALTER-SIDOTTI--BARBAZUL--301--Live-Era/26312/",
-        "imagen": "https://files.redtickets.uy/imagenes/f4c3448a-7751-4174-bf8c-9c3833101dae_Event_0.jpg",
+        "url": "https://redtickets.uy/evento/Show-de-StandUp-en-Bulevar-Bar/27032/",
+        "imagen": "https://files.redtickets.uy/imagenes/5e0b4170-d4b2-48f7-b39a-43b606018571_Event_27032.jpg",
         "origen": "RedTickets",
         "categoria": "Música",
-        "lugar_detallado": "Live Era",
+        "lugar_detallado": "Bulevar General Artigas 3946",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "KEVIN JOHANSEN & LINIERS",
+        "fecha": "Viernes 30 de Enero",
+        "url": "https://redtickets.uy/evento/KEVIN-JOHANSEN--LINIERS/25936/",
+        "imagen": "https://files.redtickets.uy/imagenes/b7667811-3c6b-4746-803d-0dbdea385d07_Event_25936.jpg",
+        "origen": "RedTickets",
+        "categoria": "Música",
+        "lugar_detallado": "Medio y Medio",
         "descripcion_completa": ""
     },
     {
@@ -237,6 +177,16 @@
         "origen": "RedTickets",
         "categoria": "Música",
         "lugar_detallado": "Tatayaba - Patio cervecero",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Gaspar Benegas Punta del Diablo",
+        "fecha": "Martes 3 de Febrero",
+        "url": "https://redtickets.uy/evento/Gaspar-Benegas-Punta-del-Diablo/26565/",
+        "imagen": "https://files.redtickets.uy/imagenes/1938edab-63ba-4dba-a1b3-b801d7384ae7_Event_26565.jpg",
+        "origen": "RedTickets",
+        "categoria": "Música",
+        "lugar_detallado": "Gorila Sala de Shows y Paseo Gastronómico",
         "descripcion_completa": ""
     },
     {
@@ -470,6 +420,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "ÑU EN SUVD",
+        "fecha": "Martes 10 de Febrero & 1 más",
+        "url": "https://redtickets.uy/evento/NU-EN-SUVD/24309/",
+        "imagen": "https://files.redtickets.uy/imagenes/9f2c6772-ea58-4a80-8794-2382e8655642_Event_24309.jpg",
+        "origen": "RedTickets",
+        "categoria": "Música",
+        "lugar_detallado": "Sociedad Urbana Villa Dolores",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "ENFORCER (SUE) - 10/2 - Live Era",
         "fecha": "Martes 10 de Febrero",
         "url": "https://redtickets.uy/evento/ENFORCER-SUE--102--Live-Era/24952/",
@@ -570,6 +530,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "Carnaval al mango",
+        "fecha": "Sábado 14 de Febrero",
+        "url": "https://redtickets.uy/evento/Carnaval-al-mango/27013/",
+        "imagen": "https://files.redtickets.uy/imagenes/10245754-4098-45a7-9e4a-16417b9c5994_Event_27013.jpg",
+        "origen": "RedTickets",
+        "categoria": "Música",
+        "lugar_detallado": "Camping Zorrilla",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "Mango del Amor / San Valentín",
         "fecha": "Sábado 14 de Febrero",
         "url": "https://redtickets.uy/evento/Mango-del-Amor--San-Valentin/26983/",
@@ -583,7 +553,7 @@
         "titulo": "CHACHO RAMOS",
         "fecha": "Domingo 15 de Febrero",
         "url": "https://redtickets.uy/evento/CHACHO-RAMOS/25944/",
-        "imagen": "https://files.redtickets.uy/imagenes/25d81636-7083-4141-8d42-a499aba0bf80_Event_25944.jpg",
+        "imagen": "https://files.redtickets.uy/imagenes/34684304-0ecd-4e67-8fbb-5d2237a0d24d_Event_25944.jpg",
         "origen": "RedTickets",
         "categoria": "Música",
         "lugar_detallado": "Medio y Medio",
@@ -690,6 +660,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "ALQUIMIA (Spuntone - Mendaro - Martinez) en Soto Bosque",
+        "fecha": "Viernes 20 de Febrero",
+        "url": "https://redtickets.uy/evento/ALQUIMIA-Spuntone--Mendaro--Martinez-en-Soto-Bosque/27064/",
+        "imagen": "https://files.redtickets.uy/imagenes/008bedb3-f498-487e-bd9c-2a7c456d0df3_Event_27064.jpg",
+        "origen": "RedTickets",
+        "categoria": "Música",
+        "lugar_detallado": "SOTO BOSQUE",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "MOTA - 21/2 - Live Era",
         "fecha": "Sábado 21 de Febrero",
         "url": "https://redtickets.uy/evento/MOTA--212--Live-Era/26330/",
@@ -697,16 +677,6 @@
         "origen": "RedTickets",
         "categoria": "Música",
         "lugar_detallado": "Live Era",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "El Amanecer Night Race - Ferrando (La Revancha)",
-        "fecha": "El Amanecer Night Race - La Revancha",
-        "url": "https://redtickets.uy/evento/El-Amanecer-Night-Race--Ferrando-La-Revancha/26927/",
-        "imagen": "https://files.redtickets.uy/imagenes/a96e3014-6d7f-456a-ab69-2e19b8ef902e_Event_26927.jpg",
-        "origen": "RedTickets",
-        "categoria": "Música",
-        "lugar_detallado": "Parador El Respeto - Balneario Ferrando",
         "descripcion_completa": ""
     },
     {
@@ -870,10 +840,10 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "GUARDIANAS KPOP - LAS GUERRERAS EN MONTEVIDEO - 8/3",
+        "titulo": "LAS GUERRERAS EN MONTEVIDEO - GUARDIANAS KPOP - 8/3",
         "fecha": "Domingo 8 de Marzo",
-        "url": "https://redtickets.uy/evento/GUARDIANAS-KPOP--LAS-GUERRERAS-EN-MONTEVIDEO--83/26944/",
-        "imagen": "https://files.redtickets.uy/imagenes/5900b08b-c304-4422-a02e-1054a70e5c36_Event_26944.jpg",
+        "url": "https://redtickets.uy/evento/LAS-GUERRERAS-EN-MONTEVIDEO--GUARDIANAS-KPOP--83/26944/",
+        "imagen": "https://files.redtickets.uy/imagenes/132298af-26e2-4465-8cd8-374ed062ee8c_Event_26944.jpg",
         "origen": "RedTickets",
         "categoria": "Música",
         "lugar_detallado": "Radisson Montevideo Victoria Plaza Hotel",
@@ -907,6 +877,16 @@
         "origen": "RedTickets",
         "categoria": "Música",
         "lugar_detallado": "Teatro 28 de Febrero",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "K-POP STARS Live Show (Directo desde Korea) - Guardianas K- POP",
+        "fecha": "Miércoles 11 de Marzo",
+        "url": "https://redtickets.uy/evento/KPOP-STARS-Live-Show-Directo-desde-Korea--Guardianas-K-POP/27017/",
+        "imagen": "https://files.redtickets.uy/imagenes/7f2c263b-9b75-435a-bcc3-d2bf31541b47_Event_0.jpg",
+        "origen": "RedTickets",
+        "categoria": "Música",
+        "lugar_detallado": "Teatro Stella D'Italia. La Gaviota.",
         "descripcion_completa": ""
     },
     {
@@ -960,6 +940,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "Cazadores Doradas – Guerreras del K-Pop | Plaza de Toros – Sala Multiespacio",
+        "fecha": "Sábado 14 de Marzo",
+        "url": "https://redtickets.uy/evento/Cazadores-Doradas--Guerreras-del-KPop--Plaza-de-Toros--Sala-Multiespacio/26378/",
+        "imagen": "https://files.redtickets.uy/imagenes/a684844b-7b09-4f1f-a198-5d1baea05702_Event_26378.jpg",
+        "origen": "RedTickets",
+        "categoria": "Música",
+        "lugar_detallado": "Plaza de Toros Real de San Carlos",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "1915",
         "fecha": "Sábado 14 de Marzo",
         "url": "https://redtickets.uy/evento/1915/24155/",
@@ -997,6 +987,16 @@
         "origen": "RedTickets",
         "categoria": "Música",
         "lugar_detallado": "Sala Camacuá",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "GUERRERAS DORADAS EN MINAS",
+        "fecha": "Domingo 15 de Marzo",
+        "url": "https://redtickets.uy/evento/GUERRERAS-DORADAS-EN-MINAS/27011/",
+        "imagen": "https://files.redtickets.uy/imagenes/559a9bc9-9658-41aa-92db-6ac21e307c7a_Event_0.jpg",
+        "origen": "RedTickets",
+        "categoria": "Música",
+        "lugar_detallado": "Teatro Lavalleja",
         "descripcion_completa": ""
     },
     {
@@ -1067,6 +1067,16 @@
         "origen": "RedTickets",
         "categoria": "Música",
         "lugar_detallado": "BeSport",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "El Amanecer Night Race - Ferrando (La Revancha)",
+        "fecha": "El Amanecer Night Race - La Revancha",
+        "url": "https://redtickets.uy/evento/El-Amanecer-Night-Race--Ferrando-La-Revancha/26927/",
+        "imagen": "https://files.redtickets.uy/imagenes/99e26043-63fb-44b5-841b-c8c3e374ac44_Event_26927.jpg",
+        "origen": "RedTickets",
+        "categoria": "Música",
+        "lugar_detallado": "Parador El Respeto - Balneario Ferrando",
         "descripcion_completa": ""
     },
     {
@@ -1350,143 +1360,23 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "CARNAVAL DEL VELODROMO - MARTES 27/01",
-        "fecha": "Martes 27 de Enero",
-        "url": "https://redtickets.uy/evento/CARNAVAL-DEL-VELODROMO--MARTES-2701/26947/",
-        "imagen": "https://files.redtickets.uy/imagenes/a2c2068d-4ca2-43d0-8ee0-2553f265b447_Event_26947.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Velódromo Municipal de Montevideo",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "TABLADO 1ERO DE MAYO - MARTES 27.01",
-        "fecha": "Martes 27 de Enero",
-        "url": "https://redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--MARTES-2701/26770/",
-        "imagen": "https://files.redtickets.uy/imagenes/43710b7a-5aa8-4ab3-a396-12861969f464_Event_26770.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Tablado Primero de Mayo",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "TABLADO MONUMENTAL DE LA COSTA - MARTES 27.01",
-        "fecha": "Martes 27 de Enero",
-        "url": "https://redtickets.uy/evento/TABLADO-MONUMENTAL-DE-LA-COSTA--MARTES-2701/26707/",
-        "imagen": "https://files.redtickets.uy/imagenes/0376691e-3486-4bb8-8eeb-0ce2a011b57b_Event_26707.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Av. a la Playa & Avenida Giannattasio",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "TABLADO CLUB MALVIN - MARTES 27.01",
-        "fecha": "Martes 27 de Enero",
-        "url": "https://redtickets.uy/evento/TABLADO-CLUB-MALVIN--MARTES-2701/26805/",
-        "imagen": "https://files.redtickets.uy/imagenes/644a8b83-0aa0-4f9a-86a8-cc604350ea67_Event_26805.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Tablado Malvin",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "TABLADO DEL PARQUE - MIÉRCOLES 28.01",
-        "fecha": "Miércoles 28 de Enero",
-        "url": "https://redtickets.uy/evento/TABLADO-DEL-PARQUE--MIERCOLES-2801/26872/",
-        "imagen": "https://files.redtickets.uy/imagenes/7f6defa6-22da-4684-801f-357c46e25205_Event_26872.jpg",
+        "titulo": "TABLADO DEL PARQUE - VIERNES 30.01",
+        "fecha": "Viernes 30 de Enero",
+        "url": "https://redtickets.uy/evento/TABLADO-DEL-PARQUE--VIERNES-3001/26949/",
+        "imagen": "https://files.redtickets.uy/imagenes/f848af0b-285a-46f7-97c2-bb9d972ee7e4_Event_26949.jpg",
         "origen": "RedTickets",
         "categoria": "Carnaval",
         "lugar_detallado": "Tablado Parque Rodó",
         "descripcion_completa": ""
     },
     {
-        "titulo": "TABLADO 1ERO DE MAYO - MIÉRCOLES 28.01",
-        "fecha": "Miércoles 28 de Enero",
-        "url": "https://redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--MIERCOLES-2801/26771/",
-        "imagen": "https://files.redtickets.uy/imagenes/46ace617-a4dc-49ba-a085-451ff98f0a83_Event_26771.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Tablado Primero de Mayo",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "CARNAVAL DEL VELODROMO - MIÉRCOLES 28/01",
-        "fecha": "Miércoles 28 de Enero",
-        "url": "https://redtickets.uy/evento/CARNAVAL-DEL-VELODROMO--MIERCOLES-2801/26948/",
-        "imagen": "https://files.redtickets.uy/imagenes/93658f1a-6c4b-4e04-b213-8d18a96ad280_Event_26948.jpg",
+        "titulo": "CARNAVAL DEL VELODROMO - VIERNES 30/01",
+        "fecha": "Viernes 30 de Enero",
+        "url": "https://redtickets.uy/evento/CARNAVAL-DEL-VELODROMO--VIERNES-3001/27022/",
+        "imagen": "https://files.redtickets.uy/imagenes/d2c90cfa-295d-4f04-bb1b-0ddbdce90cbd_Event_27022.jpg",
         "origen": "RedTickets",
         "categoria": "Carnaval",
         "lugar_detallado": "Velódromo Municipal de Montevideo",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "TABLADO CLUB MALVIN - MIÉRCOLES 28.01",
-        "fecha": "Miércoles 28 de Enero",
-        "url": "https://redtickets.uy/evento/TABLADO-CLUB-MALVIN--MIERCOLES-2801/26806/",
-        "imagen": "https://files.redtickets.uy/imagenes/126b3f47-1f3d-436c-9490-92e3d52481d9_Event_26806.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Tablado Malvin",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "TABLADO MONUMENTAL DE LA COSTA - MIÉRCOLES 28.01",
-        "fecha": "Miércoles 28 de Enero",
-        "url": "https://redtickets.uy/evento/TABLADO-MONUMENTAL-DE-LA-COSTA--MIERCOLES-2801/26708/",
-        "imagen": "https://files.redtickets.uy/imagenes/2a92b721-be24-4283-a5d4-c9b0bfc8f21c_Event_26708.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Av. a la Playa & Avenida Giannattasio",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "TABLADO MONUMENTAL DE LA COSTA - JUEVES 29.01",
-        "fecha": "Jueves 29 de Enero",
-        "url": "https://redtickets.uy/evento/TABLADO-MONUMENTAL-DE-LA-COSTA--JUEVES-2901/26709/",
-        "imagen": "https://files.redtickets.uy/imagenes/88ae6fc8-04ef-428d-aa5f-16971b1b9d8e_Event_26709.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Av. a la Playa & Avenida Giannattasio",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "TABLADO 1ERO DE MAYO - JUEVES 29.01",
-        "fecha": "Jueves 29 de Enero",
-        "url": "https://redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--JUEVES-2901/26772/",
-        "imagen": "https://files.redtickets.uy/imagenes/97deed61-d1fa-4bd5-a3c9-9f1cc49f099c_Event_26772.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Tablado Primero de Mayo",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "TABLADO DEL PARQUE -JUEVES 29.01",
-        "fecha": "Jueves 29 de Enero",
-        "url": "https://redtickets.uy/evento/TABLADO-DEL-PARQUE-JUEVES-2901/26873/",
-        "imagen": "https://files.redtickets.uy/imagenes/c1f3cfd8-c113-4685-bd61-6d5a6bac4611_Event_26873.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Tablado Parque Rodó",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "CARNAVAL DEL VELODROMO - JUEVES 29/01",
-        "fecha": "Jueves 29 de Enero",
-        "url": "https://redtickets.uy/evento/CARNAVAL-DEL-VELODROMO--JUEVES-2901/26984/",
-        "imagen": "https://files.redtickets.uy/imagenes/3ddd734e-ac40-4230-92ee-807d0067fe2d_Event_26984.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Velódromo Municipal de Montevideo",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "TABLADO CLUB MALVIN - JUEVES 29.01",
-        "fecha": "Jueves 29 de Enero",
-        "url": "https://redtickets.uy/evento/TABLADO-CLUB-MALVIN--JUEVES-2901/26807/",
-        "imagen": "https://files.redtickets.uy/imagenes/9331b2c4-37c8-494f-b25e-ee86cc6562d4_Event_26807.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Tablado Malvin",
         "descripcion_completa": ""
     },
     {
@@ -1500,16 +1390,6 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "TABLADO DEL PARQUE - VIERNES 30.01",
-        "fecha": "Viernes 30 de Enero",
-        "url": "https://redtickets.uy/evento/TABLADO-DEL-PARQUE--VIERNES-3001/26949/",
-        "imagen": "https://files.redtickets.uy/imagenes/f848af0b-285a-46f7-97c2-bb9d972ee7e4_Event_26949.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Tablado Parque Rodó",
-        "descripcion_completa": ""
-    },
-    {
         "titulo": "TABLADO CLUB MALVIN - VIERNES 30.01",
         "fecha": "Viernes 30 de Enero",
         "url": "https://redtickets.uy/evento/TABLADO-CLUB-MALVIN--VIERNES-3001/26954/",
@@ -1520,13 +1400,23 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "Carnaval 2026 - Viernes 30 de enero - Anfiteatro Canario Luna",
+        "titulo": "Tablado Parque de los Fogones - VIERNES 30.01",
         "fecha": "Viernes 30 de Enero",
-        "url": "https://redtickets.uy/evento/Carnaval-2026--Viernes-30-de-enero--Anfiteatro-Canario-Luna/26934/",
-        "imagen": "https://files.redtickets.uy/imagenes/d4b0f284-f5e8-46a8-aa8c-f07a85a9036b_Event_26934.jpg",
+        "url": "https://redtickets.uy/evento/Tablado-Parque-de-los-Fogones--VIERNES-3001/27006/",
+        "imagen": "https://files.redtickets.uy/imagenes/d7e5caf0-810a-4758-a355-79f09406a150_Event_27006.jpg",
         "origen": "RedTickets",
         "categoria": "Carnaval",
-        "lugar_detallado": "Anfiteatro Canario Luna",
+        "lugar_detallado": "Parque de los Fogones",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Tablado Parque de los Fogones - SABADO 30.01",
+        "fecha": "Viernes 30 de Enero",
+        "url": "https://redtickets.uy/evento/Tablado-Parque-de-los-Fogones--SABADO-3001/27007/",
+        "imagen": "https://files.redtickets.uy/imagenes/b6e56620-ab48-4c63-911f-bd30c2a9c81e_Event_27007.jpg",
+        "origen": "RedTickets",
+        "categoria": "Carnaval",
+        "lugar_detallado": "Parque de los Fogones",
         "descripcion_completa": ""
     },
     {
@@ -1537,6 +1427,26 @@
         "origen": "RedTickets",
         "categoria": "Carnaval",
         "lugar_detallado": "Av. a la Playa & Avenida Giannattasio",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Tablado Paso de las Duranas - VIERNES 30.01",
+        "fecha": "Viernes 30 de Enero",
+        "url": "https://redtickets.uy/evento/Tablado-Paso-de-las-Duranas--VIERNES-3001/27009/",
+        "imagen": "https://files.redtickets.uy/imagenes/9ffbb1cb-aef0-44b9-8971-a29d97406d93_Event_27009.jpg",
+        "origen": "RedTickets",
+        "categoria": "Carnaval",
+        "lugar_detallado": "Teatro Duranas",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Carnaval 2026 - Viernes 30 de enero - Anfiteatro Canario Luna",
+        "fecha": "Viernes 30 de Enero",
+        "url": "https://redtickets.uy/evento/Carnaval-2026--Viernes-30-de-enero--Anfiteatro-Canario-Luna/26934/",
+        "imagen": "https://files.redtickets.uy/imagenes/d4b0f284-f5e8-46a8-aa8c-f07a85a9036b_Event_26934.jpg",
+        "origen": "RedTickets",
+        "categoria": "Carnaval",
+        "lugar_detallado": "Anfiteatro Canario Luna",
         "descripcion_completa": ""
     },
     {
@@ -1580,6 +1490,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "CARNAVAL DEL VELODROMO - SÁBADO 31/01",
+        "fecha": "Sábado 31 de Enero",
+        "url": "https://redtickets.uy/evento/CARNAVAL-DEL-VELODROMO--SABADO-3101/27025/",
+        "imagen": "https://files.redtickets.uy/imagenes/40b7c02a-b80b-4327-bd49-1b0bbc07fa1c_Event_27025.jpg",
+        "origen": "RedTickets",
+        "categoria": "Carnaval",
+        "lugar_detallado": "Velódromo Municipal de Montevideo",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "TABLADO MONUMENTAL DE LA COSTA - SÁBADO 31.01",
         "fecha": "Sábado 31 de Enero",
         "url": "https://redtickets.uy/evento/TABLADO-MONUMENTAL-DE-LA-COSTA--SABADO-3101/26720/",
@@ -1587,6 +1507,16 @@
         "origen": "RedTickets",
         "categoria": "Carnaval",
         "lugar_detallado": "Av. a la Playa & Avenida Giannattasio",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Tablado Paso de las Duranas - SABADO 31.01",
+        "fecha": "Sábado 31 de Enero",
+        "url": "https://redtickets.uy/evento/Tablado-Paso-de-las-Duranas--SABADO-3101/27010/",
+        "imagen": "https://files.redtickets.uy/imagenes/95c6a53d-f083-441c-a622-dcb5aebed2ca_Event_27010.jpg",
+        "origen": "RedTickets",
+        "categoria": "Carnaval",
+        "lugar_detallado": "Teatro Duranas",
         "descripcion_completa": ""
     },
     {
@@ -1610,16 +1540,6 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "TABLADO 1ERO DE MAYO - DOMINGO 01.02",
-        "fecha": "Domingo 1 de Febrero",
-        "url": "https://redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--DOMINGO-0102/26969/",
-        "imagen": "https://files.redtickets.uy/imagenes/54cd5901-c751-4306-9f99-d96999de48de_Event_26969.jpg",
-        "origen": "RedTickets",
-        "categoria": "Carnaval",
-        "lugar_detallado": "Tablado Primero de Mayo",
-        "descripcion_completa": ""
-    },
-    {
         "titulo": "TABLADO DEL PARQUE - DOMINGO 01.02",
         "fecha": "Domingo 1 de Febrero",
         "url": "https://redtickets.uy/evento/TABLADO-DEL-PARQUE--DOMINGO-0102/26952/",
@@ -1637,6 +1557,26 @@
         "origen": "RedTickets",
         "categoria": "Carnaval",
         "lugar_detallado": "Tablado Malvin",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "TABLADO 1ERO DE MAYO - DOMINGO 01.02",
+        "fecha": "Domingo 1 de Febrero",
+        "url": "https://redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--DOMINGO-0102/26969/",
+        "imagen": "https://files.redtickets.uy/imagenes/54cd5901-c751-4306-9f99-d96999de48de_Event_26969.jpg",
+        "origen": "RedTickets",
+        "categoria": "Carnaval",
+        "lugar_detallado": "Tablado Primero de Mayo",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "CARNAVAL DEL VELODROMO - DOMINGO 01/02",
+        "fecha": "Domingo 1 de Febrero",
+        "url": "https://redtickets.uy/evento/CARNAVAL-DEL-VELODROMO--DOMINGO-0102/27035/",
+        "imagen": "https://files.redtickets.uy/imagenes/c467e651-07b7-4219-9815-1f3b966ae81b_Event_27035.jpg",
+        "origen": "RedTickets",
+        "categoria": "Carnaval",
+        "lugar_detallado": "Velódromo Municipal de Montevideo",
         "descripcion_completa": ""
     },
     {
@@ -1660,6 +1600,26 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "Tablado Parque de los Fogones - DOMINGO 01.02",
+        "fecha": "Domingo 1 de Febrero",
+        "url": "https://redtickets.uy/evento/Tablado-Parque-de-los-Fogones--DOMINGO-0102/27005/",
+        "imagen": "https://files.redtickets.uy/imagenes/751c0fca-07b1-4f8c-b978-566dc54c9519_Event_27005.jpg",
+        "origen": "RedTickets",
+        "categoria": "Carnaval",
+        "lugar_detallado": "Parque de los Fogones",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Tablado Paso de las Duranas - DOMINGO 01.02",
+        "fecha": "Domingo 1 de Febrero",
+        "url": "https://redtickets.uy/evento/Tablado-Paso-de-las-Duranas--DOMINGO-0102/27008/",
+        "imagen": "https://files.redtickets.uy/imagenes/bec92e1c-2dcc-446f-8ad2-3f045a48d0a0_Event_27008.jpg",
+        "origen": "RedTickets",
+        "categoria": "Carnaval",
+        "lugar_detallado": "Teatro Duranas",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "Tablado Punta de Rieles - DOMINGO 01.02",
         "fecha": "Domingo 1 de Febrero",
         "url": "https://redtickets.uy/evento/Tablado-Punta-de-Rieles--DOMINGO-0102/27002/",
@@ -1667,6 +1627,16 @@
         "origen": "RedTickets",
         "categoria": "Carnaval",
         "lugar_detallado": "Teatro de Barrio Punta de Rieles",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "TABLADO 1ERO DE MAYO - LUNES 02.02",
+        "fecha": "Lunes 2 de Febrero",
+        "url": "https://redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--LUNES-0202/26970/",
+        "imagen": "https://files.redtickets.uy/imagenes/0fa924b3-a1a0-4b4d-88ee-422fc5ec6ad2_Event_26970.jpg",
+        "origen": "RedTickets",
+        "categoria": "Carnaval",
+        "lugar_detallado": "Tablado Primero de Mayo",
         "descripcion_completa": ""
     },
     {
@@ -1683,7 +1653,7 @@
         "titulo": "TABLADO CLUB MALVIN - LUNES 02.02",
         "fecha": "Lunes 2 de Febrero",
         "url": "https://redtickets.uy/evento/TABLADO-CLUB-MALVIN--LUNES-0202/26960/",
-        "imagen": "https://files.redtickets.uy/imagenes/964d4ce1-bad1-40a5-9c8c-a37b07f57949_Event_26960.jpg",
+        "imagen": "https://files.redtickets.uy/imagenes/06fb24e6-67ad-4392-9d71-aa4a19079432_Event_26960.jpg",
         "origen": "RedTickets",
         "categoria": "Carnaval",
         "lugar_detallado": "Tablado Malvin",
@@ -1920,9 +1890,9 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "TABLADO MONUMENTAL DE LA COSTA - LUNES 16.01",
+        "titulo": "TABLADO MONUMENTAL DE LA COSTA - LUNES 16.02",
         "fecha": "Lunes 16 de Febrero",
-        "url": "https://redtickets.uy/evento/TABLADO-MONUMENTAL-DE-LA-COSTA--LUNES-1601/26738/",
+        "url": "https://redtickets.uy/evento/TABLADO-MONUMENTAL-DE-LA-COSTA--LUNES-1602/26738/",
         "imagen": "https://files.redtickets.uy/imagenes/9196fe4d-317f-423f-87e8-a9489860e43b_Event_26738.jpg",
         "origen": "RedTickets",
         "categoria": "Carnaval",
@@ -1930,9 +1900,9 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "TABLADO MONUMENTAL DE LA COSTA - MARTES 17.01",
+        "titulo": "TABLADO MONUMENTAL DE LA COSTA - MARTES 17.02",
         "fecha": "Martes 17 de Febrero",
-        "url": "https://redtickets.uy/evento/TABLADO-MONUMENTAL-DE-LA-COSTA--MARTES-1701/26739/",
+        "url": "https://redtickets.uy/evento/TABLADO-MONUMENTAL-DE-LA-COSTA--MARTES-1702/26739/",
         "imagen": "https://files.redtickets.uy/imagenes/7281cc66-ffe6-45a9-a160-9f954e316c94_Event_26739.jpg",
         "origen": "RedTickets",
         "categoria": "Carnaval",
@@ -1940,9 +1910,9 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "TABLADO MONUMENTAL DE LA COSTA - MIÉRCOLES 18.01",
+        "titulo": "TABLADO MONUMENTAL DE LA COSTA - MIÉRCOLES 18.02",
         "fecha": "Miércoles 18 de Febrero",
-        "url": "https://redtickets.uy/evento/TABLADO-MONUMENTAL-DE-LA-COSTA--MIERCOLES-1801/26740/",
+        "url": "https://redtickets.uy/evento/TABLADO-MONUMENTAL-DE-LA-COSTA--MIERCOLES-1802/26740/",
         "imagen": "https://files.redtickets.uy/imagenes/16a7e292-dc9d-4bf6-9871-5c9836041377_Event_26740.jpg",
         "origen": "RedTickets",
         "categoria": "Carnaval",
@@ -1950,9 +1920,9 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "TABLADO MONUMENTAL DE LA COSTA - JUEVES 19.01",
+        "titulo": "TABLADO MONUMENTAL DE LA COSTA - JUEVES 19.02",
         "fecha": "Jueves 19 de Febrero",
-        "url": "https://redtickets.uy/evento/TABLADO-MONUMENTAL-DE-LA-COSTA--JUEVES-1901/26741/",
+        "url": "https://redtickets.uy/evento/TABLADO-MONUMENTAL-DE-LA-COSTA--JUEVES-1902/26741/",
         "imagen": "https://files.redtickets.uy/imagenes/ac016aa7-bf22-48b2-8cad-1530f84baddd_Event_26741.jpg",
         "origen": "RedTickets",
         "categoria": "Carnaval",
@@ -2060,13 +2030,13 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "EVITTA LUNA  -  “PARÁ DESQUICIADA” -  PUNTA del ESTE",
-        "fecha": "Jueves 29 de Enero",
-        "url": "https://redtickets.uy/evento/EVITTA-LUNA----PARA-DESQUICIADA---PUNTA-del-ESTE/25872/",
-        "imagen": "https://files.redtickets.uy/imagenes/c6b9b70b-066d-4c76-8fbd-5d235a4ec3f9_Event_0.jpg",
+        "titulo": "Circo Tranzat",
+        "fecha": "Tranzat",
+        "url": "https://redtickets.uy/evento/Circo-Tranzat/26665/",
+        "imagen": "https://files.redtickets.uy/imagenes/32730937-3440-46b5-b2e4-13ae8fdd665d_Event_0.jpg",
         "origen": "RedTickets",
         "categoria": "Teatro",
-        "lugar_detallado": "Cine Teatro Cantegril",
+        "lugar_detallado": "Castillo De Piria",
         "descripcion_completa": ""
     },
     {
@@ -2077,6 +2047,26 @@
         "origen": "RedTickets",
         "categoria": "Teatro",
         "lugar_detallado": "Sala Camacuá",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "La RealiDAT",
+        "fecha": "Viernes 30 de Enero & 5 más",
+        "url": "https://redtickets.uy/evento/La-RealiDAT/26308/",
+        "imagen": "https://files.redtickets.uy/imagenes/0090977a-296c-4af8-9c4e-c2ec47902e68_Event_26308.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Teatro Circular",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "El Juego de la Copa",
+        "fecha": "Viernes 30 de Enero",
+        "url": "https://redtickets.uy/evento/El-Juego-de-la-Copa/26837/",
+        "imagen": "https://files.redtickets.uy/imagenes/f74ec599-b25a-432c-b40a-26782be1f600_Event_26837.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Centro Cultural Bastión del Carmen",
         "descripcion_completa": ""
     },
     {
@@ -2130,6 +2120,56 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "Germán Medina Show",
+        "fecha": "Jueves 5 de Febrero",
+        "url": "https://redtickets.uy/evento/German-Medina-Show/26668/",
+        "imagen": "https://files.redtickets.uy/imagenes/4e6deb55-a7a0-4b3d-a476-fa0136a4eadc_Event_26668.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "COMPLEJO ROSE",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "GRACIELA RODRIGUEZ - La solteria... ¿Esta de Moda?  05 de Febrero",
+        "fecha": "ÚLTIMAS FUNCIONES",
+        "url": "https://redtickets.uy/evento/GRACIELA-RODRIGUEZ--La-solteria-Esta-de-Moda--05-de-Febrero/27068/",
+        "imagen": "https://files.redtickets.uy/imagenes/55544ad5-9410-43d5-927f-17d68be2cd14_Event_0.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Casa de la Cultura",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Petru Valenski presenta Festival de risa",
+        "fecha": "Viernes 6 de Febrero",
+        "url": "https://redtickets.uy/evento/Petru-Valenski-presenta-Festival-de-risa/27067/",
+        "imagen": "https://files.redtickets.uy/imagenes/6797be36-870f-4c09-b54f-68818586dedf_Event_0.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Sala Larrañaga",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "SUEÑO DE UNA LOCA NOCHE DE VERANO",
+        "fecha": "Viernes 6 de Febrero & 3 más",
+        "url": "https://redtickets.uy/evento/SUENO-DE-UNA-LOCA-NOCHE-DE-VERANO/26626/",
+        "imagen": "https://files.redtickets.uy/imagenes/c4a3a9e1-1210-4191-a10c-4c4eb6f472fa_Event_26626.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Teatro El Tinglado",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "EL PREMIO",
+        "fecha": "Viernes 6 de Febrero",
+        "url": "https://redtickets.uy/evento/EL-PREMIO/26830/",
+        "imagen": "https://files.redtickets.uy/imagenes/fe557b6d-2dbb-4979-a783-b983bc6d9d81_Event_26830.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Hotel Argentino",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "JUEGO DE PIRATAS",
         "fecha": "Sábado 7 de Febrero",
         "url": "https://redtickets.uy/evento/JUEGO-DE-PIRATAS/19575/",
@@ -2150,16 +2190,6 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "Solilokia: Mujeres en Alejandría",
-        "fecha": "ABONO 4 FUNCIONES & 4 más",
-        "url": "https://redtickets.uy/evento/Solilokia-Mujeres-en-Alejandria/26891/",
-        "imagen": "https://files.redtickets.uy/imagenes/fa8e53ce-3a66-48fa-bd6e-ca93c01648bc_Event_26891.jpg",
-        "origen": "RedTickets",
-        "categoria": "Teatro",
-        "lugar_detallado": "Alejandria Café de las Artes",
-        "descripcion_completa": ""
-    },
-    {
         "titulo": "JACK. El destripador.",
         "fecha": "Sábado 7 de Febrero",
         "url": "https://redtickets.uy/evento/JACK-El-destripador/23369/",
@@ -2170,113 +2200,63 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "EL GRAN SAFARI",
-        "fecha": "Sábado 21 de Febrero",
-        "url": "https://redtickets.uy/evento/EL-GRAN-SAFARI/21774/",
-        "imagen": "https://files.redtickets.uy/imagenes/d7994ed5-9563-44f6-b48e-e6deffee18cd_Event_21774.jpg",
+        "titulo": "Canción del primer  deseo",
+        "fecha": "Sábado 7 de Febrero & 6 más",
+        "url": "https://redtickets.uy/evento/Cancion-del-primer--deseo/26309/",
+        "imagen": "https://files.redtickets.uy/imagenes/470814c4-075f-4c4b-a7aa-e7ae2449db36_Event_26309.jpg",
         "origen": "RedTickets",
         "categoria": "Teatro",
-        "lugar_detallado": "Castillo Pittamiglio",
+        "lugar_detallado": "Teatro Circular",
         "descripcion_completa": ""
     },
     {
-        "titulo": "Mala Persona",
-        "fecha": "Sábado 21 de Febrero & 4 más",
-        "url": "https://redtickets.uy/evento/Mala-Persona/26157/",
-        "imagen": "https://files.redtickets.uy/imagenes/6b3bb201-df81-4fc6-807b-93bf266be4b7_Event_26157.jpg",
+        "titulo": "Solilokia: Mujeres en Alejandría",
+        "fecha": "ABONO 4 FUNCIONES & 4 más",
+        "url": "https://redtickets.uy/evento/Solilokia-Mujeres-en-Alejandria/26891/",
+        "imagen": "https://files.redtickets.uy/imagenes/fa8e53ce-3a66-48fa-bd6e-ca93c01648bc_Event_26891.jpg",
         "origen": "RedTickets",
         "categoria": "Teatro",
-        "lugar_detallado": "Paraguay 1217",
+        "lugar_detallado": "Alejandria Café de las Artes",
         "descripcion_completa": ""
     },
     {
-        "titulo": "QUIROGA. Amor, Locura y Muerte",
-        "fecha": "Sábado 21 de Febrero",
-        "url": "https://redtickets.uy/evento/QUIROGA-Amor-Locura-y-Muerte/24194/",
-        "imagen": "https://files.redtickets.uy/imagenes/592cf772-2c95-44c6-91e9-4157343db5b8_Event_24194.jpg",
+        "titulo": "Perra vida, dulces sueños.",
+        "fecha": "Miércoles 11 de Febrero & 2 más",
+        "url": "https://redtickets.uy/evento/Perra-vida-dulces-suenos/26762/",
+        "imagen": "https://files.redtickets.uy/imagenes/84a91097-b6ec-4d48-8636-08248a7760b7_Event_26762.jpg",
         "origen": "RedTickets",
         "categoria": "Teatro",
-        "lugar_detallado": "Castillo Pittamiglio",
+        "lugar_detallado": "La Cretina",
         "descripcion_completa": ""
     },
     {
-        "titulo": "LABERINTUM. Halloween",
-        "fecha": "Domingo 22 de Febrero",
-        "url": "https://redtickets.uy/evento/LABERINTUM-Halloween/19650/",
-        "imagen": "https://files.redtickets.uy/imagenes/ad40f34e-b4e0-4844-934d-61601fad568e_Event_19650.jpg",
+        "titulo": "PELOCA",
+        "fecha": "Jueves 12 de Febrero & 1 más",
+        "url": "https://redtickets.uy/evento/PELOCA/26916/",
+        "imagen": "https://files.redtickets.uy/imagenes/adb45ff5-68d6-4cd3-a8d4-c4111bbed26d_Event_0.jpg",
         "origen": "RedTickets",
         "categoria": "Teatro",
-        "lugar_detallado": "Castillo Pittamiglio",
+        "lugar_detallado": "La Cretina",
         "descripcion_completa": ""
     },
     {
-        "titulo": "NOCHES DE EDGAR ALLAN POE.",
-        "fecha": "Sábado 28 de Febrero",
-        "url": "https://redtickets.uy/evento/NOCHES-DE-EDGAR-ALLAN-POE/19570/",
-        "imagen": "https://files.redtickets.uy/imagenes/49c0c69b-cedc-4302-ba4c-0d643bb21dd6_Event_19570.jpg",
+        "titulo": "GABRIELA ACHER l Que hace una chica como yo a una edad como ésta",
+        "fecha": "Jueves 12 de Febrero",
+        "url": "https://redtickets.uy/evento/GABRIELA-ACHER-l-Que-hace-una-chica-como-yo-a-una-edad-como-esta/26889/",
+        "imagen": "https://files.redtickets.uy/imagenes/522e1615-21a3-489b-a26b-a44f179ea14b_Event_26889.jpg",
         "origen": "RedTickets",
         "categoria": "Teatro",
-        "lugar_detallado": "Castillo Pittamiglio",
+        "lugar_detallado": "Pueblo Narakan",
         "descripcion_completa": ""
     },
     {
-        "titulo": "LEA BENSASSON - Mi gran casamiento hebreo - HumorUnipersonal",
-        "fecha": "Jueves 12 de Marzo",
-        "url": "https://redtickets.uy/evento/LEA-BENSASSON--Mi-gran-casamiento-hebreo--HumorUnipersonal/23964/",
-        "imagen": "https://files.redtickets.uy/imagenes/4bf0cd7e-1102-445a-8835-2e3cdb220f9f_Event_23964.jpg",
+        "titulo": "Atrevi2 Vuelve con todo",
+        "fecha": "ATREVI2 VULVEN MAS QUE RENOVADOS",
+        "url": "https://redtickets.uy/evento/Atrevi2-Vuelve-con-todo/26566/",
+        "imagen": "https://files.redtickets.uy/imagenes/7537cf6e-2f17-4b05-a887-15b8e68728b7_Event_26566.jpg",
         "origen": "RedTickets",
         "categoria": "Teatro",
-        "lugar_detallado": "Magnolio Sala",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "LA URUGUAYEZ DA PALO",
-        "fecha": "Sábado 14 de Marzo",
-        "url": "https://redtickets.uy/evento/LA-URUGUAYEZ-DA-PALO/25296/",
-        "imagen": "https://files.redtickets.uy/imagenes/53cd349e-59df-4801-91ad-c9bbd523713b_Event_25296.jpg",
-        "origen": "RedTickets",
-        "categoria": "Teatro",
-        "lugar_detallado": "La Colmena | Espacio de Arte",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "SUAVECITA (Sala Campodónico)",
-        "fecha": "Sábado 21 de Marzo & 1 más",
-        "url": "https://redtickets.uy/evento/SUAVECITA-Sala-Campodonico/22101/",
-        "imagen": "https://files.redtickets.uy/imagenes/a8d1eaf4-34cd-4a9b-945d-e84f50191805_Event_22101.jpg",
-        "origen": "RedTickets",
-        "categoria": "Teatro",
-        "lugar_detallado": "Teatro El Galpón",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "´´TE PIDO MIL DISCULPAS´´ Ceci Hace y Nahuel Ivorra en MALDONADO",
-        "fecha": "Viernes 17 de Abril",
-        "url": "https://redtickets.uy/evento/TE-PIDO-MIL-DISCULPAS-Ceci-Hace-y-Nahuel-Ivorra-en-MALDONADO/25267/",
-        "imagen": "https://files.redtickets.uy/imagenes/65b56775-57a8-4b69-9968-67e35be3e1a1_Event_0.jpg",
-        "origen": "RedTickets",
-        "categoria": "Teatro",
-        "lugar_detallado": "Sala “Waldemar Bonilla”",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "TE PIDO MIL DISCULPAS STAND UP - 18/4",
-        "fecha": "Sábado 18 de Abril",
-        "url": "https://redtickets.uy/evento/TE-PIDO-MIL-DISCULPAS-STAND-UP--184/25388/",
-        "imagen": "https://files.redtickets.uy/imagenes/548c469b-f0e2-4675-bcf1-f8e1d849d151_Event_25388.jpg",
-        "origen": "RedTickets",
-        "categoria": "Teatro",
-        "lugar_detallado": "Teatro Stella DItalia. La Gaviota.",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "PABLO AGUSTIN en Montevideo - CRIADO POR LOBOS",
-        "fecha": "Viernes 24 de Abril",
-        "url": "https://redtickets.uy/evento/PABLO-AGUSTIN-en-Montevideo--CRIADO-POR-LOBOS/25553/",
-        "imagen": "https://files.redtickets.uy/imagenes/6a669cfb-71e7-4fd5-aed0-fbd0fc7b0180_Event_25553.jpg",
-        "origen": "RedTickets",
-        "categoria": "Teatro",
-        "lugar_detallado": "Teatro Stella D'Italia. La Gaviota.",
+        "lugar_detallado": "Soriano 1203",
         "descripcion_completa": ""
     },
     {
@@ -2300,6 +2280,26 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "EL GRAN SAFARI",
+        "fecha": "Sábado 21 de Febrero",
+        "url": "https://redtickets.uy/evento/EL-GRAN-SAFARI/21774/",
+        "imagen": "https://files.redtickets.uy/imagenes/d7994ed5-9563-44f6-b48e-e6deffee18cd_Event_21774.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Castillo Pittamiglio",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Mala Persona",
+        "fecha": "Sábado 21 de Febrero & 4 más",
+        "url": "https://redtickets.uy/evento/Mala-Persona/26157/",
+        "imagen": "https://files.redtickets.uy/imagenes/6b3bb201-df81-4fc6-807b-93bf266be4b7_Event_26157.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Paraguay 1217",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "LA GAMBETA EN PUNTA DEL ESTE",
         "fecha": "Sábado 21 de Febrero",
         "url": "https://redtickets.uy/evento/LA-GAMBETA-EN-PUNTA-DEL-ESTE/26550/",
@@ -2307,6 +2307,16 @@
         "origen": "RedTickets",
         "categoria": "Teatro",
         "lugar_detallado": "Cine Teatro Cantegril",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "QUIROGA. Amor, Locura y Muerte",
+        "fecha": "Sábado 21 de Febrero",
+        "url": "https://redtickets.uy/evento/QUIROGA-Amor-Locura-y-Muerte/24194/",
+        "imagen": "https://files.redtickets.uy/imagenes/592cf772-2c95-44c6-91e9-4157343db5b8_Event_24194.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Castillo Pittamiglio",
         "descripcion_completa": ""
     },
     {
@@ -2350,6 +2360,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "LABERINTUM. Halloween",
+        "fecha": "Domingo 22 de Febrero",
+        "url": "https://redtickets.uy/evento/LABERINTUM-Halloween/19650/",
+        "imagen": "https://files.redtickets.uy/imagenes/ad40f34e-b4e0-4844-934d-61601fad568e_Event_19650.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Castillo Pittamiglio",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "EZEQUIEL CAMPA - TODO STAND UP - 27/2 (Punta del Este)",
         "fecha": "Viernes 27 de Febrero",
         "url": "https://redtickets.uy/evento/EZEQUIEL-CAMPA--TODO-STAND-UP--272-Punta-del-Este/26684/",
@@ -2360,23 +2380,23 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "NOCHES DE EDGAR ALLAN POE.",
+        "fecha": "Sábado 28 de Febrero",
+        "url": "https://redtickets.uy/evento/NOCHES-DE-EDGAR-ALLAN-POE/19570/",
+        "imagen": "https://files.redtickets.uy/imagenes/49c0c69b-cedc-4302-ba4c-0d643bb21dd6_Event_19570.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Castillo Pittamiglio",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "SER HUMANA",
-        "fecha": "Domingo 1 de Marzo",
+        "fecha": "Domingo 1 de Marzo & 1 más",
         "url": "https://redtickets.uy/evento/SER-HUMANA/26892/",
         "imagen": "https://files.redtickets.uy/imagenes/35ad717d-27de-4c8e-a7ca-e63c87a0222e_Event_26892.jpg",
         "origen": "RedTickets",
         "categoria": "Teatro",
         "lugar_detallado": "Teatro Victoria",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "Detrás de la mirada ajena",
-        "fecha": "Jueves 5 de Marzo & 2 más",
-        "url": "https://redtickets.uy/evento/Detras-de-la-mirada-ajena/26670/",
-        "imagen": "https://files.redtickets.uy/imagenes/ecd8d2f3-4786-47dc-adfd-82dfa334428d_Event_0.jpg",
-        "origen": "RedTickets",
-        "categoria": "Teatro",
-        "lugar_detallado": "ACJ Montevideo - Centro",
         "descripcion_completa": ""
     },
     {
@@ -2390,6 +2410,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "Detrás de la mirada ajena",
+        "fecha": "Jueves 5 de Marzo & 2 más",
+        "url": "https://redtickets.uy/evento/Detras-de-la-mirada-ajena/26670/",
+        "imagen": "https://files.redtickets.uy/imagenes/ecd8d2f3-4786-47dc-adfd-82dfa334428d_Event_0.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "ACJ Montevideo - Centro",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "LUCAS UPSTEIN EN MONTEVIDEO 2026",
         "fecha": "Viernes 6 de Marzo",
         "url": "https://redtickets.uy/evento/LUCAS-UPSTEIN-EN-MONTEVIDEO-2026/26827/",
@@ -2397,6 +2427,16 @@
         "origen": "RedTickets",
         "categoria": "Teatro",
         "lugar_detallado": "Sala Camacuá",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "LOURDES FERRO - Confesiones de una astróloga",
+        "fecha": "Viernes 6 de Marzo",
+        "url": "https://redtickets.uy/evento/LOURDES-FERRO--Confesiones-de-una-astrologa/27063/",
+        "imagen": "https://files.redtickets.uy/imagenes/c23bddac-b53c-46f9-a473-7f10f20a30c6_Event_27063.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Teatro del Notariado",
         "descripcion_completa": ""
     },
     {
@@ -2433,7 +2473,7 @@
         "titulo": "GUARDIANAS KPOP - LAS GUERRERAS en PUNTA DEL ESTE 7/3",
         "fecha": "Sábado 7 de Marzo",
         "url": "https://redtickets.uy/evento/GUARDIANAS-KPOP--LAS-GUERRERAS-en-PUNTA-DEL-ESTE-73/26945/",
-        "imagen": "https://files.redtickets.uy/imagenes/ad4a1d30-fd32-4a7c-8dfa-84290e3b21a3_Event_26945.jpg",
+        "imagen": "https://files.redtickets.uy/imagenes/3f9a4fde-64ac-4066-a2f1-13e4e733bb9a_Event_26945.jpg",
         "origen": "RedTickets",
         "categoria": "Teatro",
         "lugar_detallado": "Cine Teatro Cantegril",
@@ -2447,6 +2487,16 @@
         "origen": "RedTickets",
         "categoria": "Teatro",
         "lugar_detallado": "Teatro Stella D'Italia. La Gaviota.",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "LEA BENSASSON - Mi gran casamiento hebreo - HumorUnipersonal",
+        "fecha": "Jueves 12 de Marzo",
+        "url": "https://redtickets.uy/evento/LEA-BENSASSON--Mi-gran-casamiento-hebreo--HumorUnipersonal/23964/",
+        "imagen": "https://files.redtickets.uy/imagenes/4bf0cd7e-1102-445a-8835-2e3cdb220f9f_Event_23964.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Magnolio Sala",
         "descripcion_completa": ""
     },
     {
@@ -2490,6 +2540,26 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "LA URUGUAYEZ DA PALO",
+        "fecha": "Sábado 14 de Marzo",
+        "url": "https://redtickets.uy/evento/LA-URUGUAYEZ-DA-PALO/25296/",
+        "imagen": "https://files.redtickets.uy/imagenes/53cd349e-59df-4801-91ad-c9bbd523713b_Event_25296.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "La Colmena | Espacio de Arte",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "LUIS ORPI - El peor de mis personajes -",
+        "fecha": "Sábado 14 de Marzo & 3 más",
+        "url": "https://redtickets.uy/evento/LUIS-ORPI--El-peor-de-mis-personajes-/20551/",
+        "imagen": "https://files.redtickets.uy/imagenes/ad15d847-74fe-4c29-9c2e-2c01338090fa_Event_20551.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Vieja Farmacia Solís",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "MI MADRE MI NOVIA Y YO",
         "fecha": "Sábado 14 de Marzo & 1 más",
         "url": "https://redtickets.uy/evento/MI-MADRE-MI-NOVIA-Y-YO/26813/",
@@ -2507,6 +2577,26 @@
         "origen": "RedTickets",
         "categoria": "Teatro",
         "lugar_detallado": "L'Aria - Espacio cultural",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "SUAVECITA (Sala Campodónico)",
+        "fecha": "Sábado 21 de Marzo & 1 más",
+        "url": "https://redtickets.uy/evento/SUAVECITA-Sala-Campodonico/22101/",
+        "imagen": "https://files.redtickets.uy/imagenes/a8d1eaf4-34cd-4a9b-945d-e84f50191805_Event_22101.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Teatro El Galpón",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "ENTRE ELLA Y YO",
+        "fecha": "Sábado 21 de Marzo & 1 más",
+        "url": "https://redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/",
+        "imagen": "https://files.redtickets.uy/imagenes/cae7953b-1985-4491-b3f3-42333230492e_Event_27048.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Teatro del Anglo",
         "descripcion_completa": ""
     },
     {
@@ -2560,6 +2650,36 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "´´TE PIDO MIL DISCULPAS´´ Ceci Hace y Nahuel Ivorra en MALDONADO",
+        "fecha": "Viernes 17 de Abril",
+        "url": "https://redtickets.uy/evento/TE-PIDO-MIL-DISCULPAS-Ceci-Hace-y-Nahuel-Ivorra-en-MALDONADO/25267/",
+        "imagen": "https://files.redtickets.uy/imagenes/65b56775-57a8-4b69-9968-67e35be3e1a1_Event_0.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Sala “Waldemar Bonilla”",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "TE PIDO MIL DISCULPAS STAND UP - 18/4",
+        "fecha": "Sábado 18 de Abril",
+        "url": "https://redtickets.uy/evento/TE-PIDO-MIL-DISCULPAS-STAND-UP--184/25388/",
+        "imagen": "https://files.redtickets.uy/imagenes/548c469b-f0e2-4675-bcf1-f8e1d849d151_Event_25388.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Teatro Stella DItalia. La Gaviota.",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "PABLO AGUSTIN en Montevideo - CRIADO POR LOBOS",
+        "fecha": "Viernes 24 de Abril",
+        "url": "https://redtickets.uy/evento/PABLO-AGUSTIN-en-Montevideo--CRIADO-POR-LOBOS/25553/",
+        "imagen": "https://files.redtickets.uy/imagenes/6a669cfb-71e7-4fd5-aed0-fbd0fc7b0180_Event_25553.jpg",
+        "origen": "RedTickets",
+        "categoria": "Teatro",
+        "lugar_detallado": "Teatro Stella D'Italia. La Gaviota.",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "Experiencia DALIA GUTMANN! (Sala Campodónico)",
         "fecha": "Jueves 7 de Mayo",
         "url": "https://redtickets.uy/evento/Experiencia-DALIA-GUTMANN-Sala-Campodonico/26874/",
@@ -2590,16 +2710,6 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "¿Estas Sólo? | Vuelo Compartido",
-        "fecha": "Sábados y Domingos | 11:00 a 16:00",
-        "url": "https://redtickets.uy/evento/Estas-Solo--Vuelo-Compartido/24990/",
-        "imagen": "https://files.redtickets.uy/imagenes/5a40d0b7-e956-471d-b64c-8127f8b933a8_Event_24990.jpg",
-        "origen": "RedTickets",
-        "categoria": "Turismo",
-        "lugar_detallado": "Aero Club del Uruguay",
-        "descripcion_completa": ""
-    },
-    {
         "titulo": "VISITAS A LA ISLA GORRITI",
         "fecha": "Visita a Isla Gorriti",
         "url": "https://redtickets.uy/evento/VISITAS-A-LA-ISLA-GORRITI/18651/",
@@ -2617,6 +2727,16 @@
         "origen": "RedTickets",
         "categoria": "Turismo",
         "lugar_detallado": "Torre Punta Del Este",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "VUELOS PANORÁMICOS",
+        "fecha": "Todo el año (9:00 - 18hs)",
+        "url": "https://redtickets.uy/evento/VUELOS-PANORAMICOS/19044/",
+        "imagen": "https://files.redtickets.uy/imagenes/321e9344-7875-4f3b-bfac-cac365fcd58c_Event_19044.jpg",
+        "origen": "RedTickets",
+        "categoria": "Turismo",
+        "lugar_detallado": "Aero Club del Uruguay",
         "descripcion_completa": ""
     },
     {
@@ -2660,26 +2780,6 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "Visitas al Parque Acuático Acuamanía",
-        "fecha": "Martes a Domingo de 10:30 a 18:30 horas",
-        "url": "https://redtickets.uy/evento/Visitas-al-Parque-Acuatico-Acuamania/25885/",
-        "imagen": "https://files.redtickets.uy/imagenes/bd615694-8fc8-4ea0-ac8c-518045f6e8d8_Event_25885.jpg",
-        "origen": "RedTickets",
-        "categoria": "Turismo",
-        "lugar_detallado": "Parque Acuático Acuamanía",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "VUELOS PANORÁMICOS",
-        "fecha": "Todo el año (9:00 - 18hs)",
-        "url": "https://redtickets.uy/evento/VUELOS-PANORAMICOS/19044/",
-        "imagen": "https://files.redtickets.uy/imagenes/321e9344-7875-4f3b-bfac-cac365fcd58c_Event_19044.jpg",
-        "origen": "RedTickets",
-        "categoria": "Turismo",
-        "lugar_detallado": "Aero Club del Uruguay",
-        "descripcion_completa": ""
-    },
-    {
         "titulo": "Parque Biomas circuito Biomas o Flora",
         "fecha": "Lunes a Sábados | De 09:00 a 16:00",
         "url": "https://redtickets.uy/evento/Parque-Biomas-circuito-Biomas-o-Flora/24454/",
@@ -2690,48 +2790,28 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "Wet & Wild - Aqua Park en COLONIA",
-        "fecha": "Martes 27 de Enero | 10 a 20hs & 4 más",
-        "url": "https://redtickets.uy/evento/Wet--Wild--Aqua-Park-en-COLONIA/26627/",
-        "imagen": "https://files.redtickets.uy/imagenes/832d13cd-7ff4-449f-bcd5-77a532052af5_Event_26627.jpg",
+        "titulo": "¿Estas Sólo? | Vuelo Compartido",
+        "fecha": "Sábados y Domingos | 11:00 a 16:00",
+        "url": "https://redtickets.uy/evento/Estas-Solo--Vuelo-Compartido/24990/",
+        "imagen": "https://files.redtickets.uy/imagenes/5a40d0b7-e956-471d-b64c-8127f8b933a8_Event_24990.jpg",
         "origen": "RedTickets",
         "categoria": "Turismo",
-        "lugar_detallado": "Playa El Alamo",
+        "lugar_detallado": "Aero Club del Uruguay",
         "descripcion_completa": ""
     },
     {
-        "titulo": "Wet & Wild - Aqua Park en PARQUE DEL PLATA",
-        "fecha": "Martes 27 de Enero | 10 a 20hs & 4 más",
-        "url": "https://redtickets.uy/evento/Wet--Wild--Aqua-Park-en-PARQUE-DEL-PLATA/26578/",
-        "imagen": "https://files.redtickets.uy/imagenes/470df078-5a26-49b5-be82-890ae6f58502_Event_26578.jpg",
+        "titulo": "Visitas al Parque Acuático Acuamanía",
+        "fecha": "Martes a Domingo de 10:30 a 18:30 horas",
+        "url": "https://redtickets.uy/evento/Visitas-al-Parque-Acuatico-Acuamania/25885/",
+        "imagen": "https://files.redtickets.uy/imagenes/bd615694-8fc8-4ea0-ac8c-518045f6e8d8_Event_25885.jpg",
         "origen": "RedTickets",
         "categoria": "Turismo",
-        "lugar_detallado": "Arroyo Solis Chico",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "Wet & Wild - Aqua Park en RIVERA",
-        "fecha": "Martes 27 de Enero | 10 a 20hs & 4 más",
-        "url": "https://redtickets.uy/evento/Wet--Wild--Aqua-Park-en-RIVERA/26620/",
-        "imagen": "https://files.redtickets.uy/imagenes/5b3d85aa-9bfd-4487-9ec5-20f66962ffbd_Event_26620.jpg",
-        "origen": "RedTickets",
-        "categoria": "Turismo",
-        "lugar_detallado": "Parque Gran Bretaña",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "Visitas guiadas al Palacio Salvo - ENERO -",
-        "fecha": "28/01 10:30 ESPAÑOL & 24 más",
-        "url": "https://redtickets.uy/evento/Visitas-guiadas-al-Palacio-Salvo--ENERO-/26462/",
-        "imagen": "https://files.redtickets.uy/imagenes/b8fdceec-2a9f-499f-9578-38bf09de4d3f_Event_0.jpg",
-        "origen": "RedTickets",
-        "categoria": "Turismo",
-        "lugar_detallado": "Palacio Salvo",
+        "lugar_detallado": "Parque Acuático Acuamanía",
         "descripcion_completa": ""
     },
     {
         "titulo": "Reserva Natural Salus - ENERO",
-        "fecha": "Miércoles 28/01 - 10:00 a 18:00 horas & 3 más",
+        "fecha": "Viernes 30/01 - 10:00 a 18:00 horas & 1 más",
         "url": "https://redtickets.uy/evento/Reserva-Natural-Salus--ENERO/26075/",
         "imagen": "https://files.redtickets.uy/imagenes/7ff52a03-b0d0-4ec2-a9ff-8c5d68247219_Event_26075.jpg",
         "origen": "RedTickets",
@@ -2741,12 +2821,52 @@
     },
     {
         "titulo": "Visitá la Plaza de Toros - Segunda Quincena de Enero",
-        "fecha": "Jueves 29 de Enero & 31 más",
+        "fecha": "Viernes 30 de Enero & 17 más",
         "url": "https://redtickets.uy/evento/Visita-la-Plaza-de-Toros--Segunda-Quincena-de-Enero/26362/",
         "imagen": "https://files.redtickets.uy/imagenes/cf01738b-90e7-4314-b658-7b8922109712_Event_26362.jpg",
         "origen": "RedTickets",
         "categoria": "Turismo",
         "lugar_detallado": "Plaza de Toros Real de San Carlos",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Wet & Wild - Aqua Park en PARQUE DEL PLATA",
+        "fecha": "Viernes 30 de Enero | 10 a 20hs & 1 más",
+        "url": "https://redtickets.uy/evento/Wet--Wild--Aqua-Park-en-PARQUE-DEL-PLATA/26578/",
+        "imagen": "https://files.redtickets.uy/imagenes/470df078-5a26-49b5-be82-890ae6f58502_Event_26578.jpg",
+        "origen": "RedTickets",
+        "categoria": "Turismo",
+        "lugar_detallado": "Arroyo Solis Chico",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Wet & Wild - Aqua Park en RIVERA",
+        "fecha": "Viernes 30 de Enero | 10 a 20hs & 1 más",
+        "url": "https://redtickets.uy/evento/Wet--Wild--Aqua-Park-en-RIVERA/26620/",
+        "imagen": "https://files.redtickets.uy/imagenes/5b3d85aa-9bfd-4487-9ec5-20f66962ffbd_Event_26620.jpg",
+        "origen": "RedTickets",
+        "categoria": "Turismo",
+        "lugar_detallado": "Parque Gran Bretaña",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Wet & Wild - Aqua Park en COLONIA",
+        "fecha": "Viernes 30 de Enero | 10 a 20hs & 1 más",
+        "url": "https://redtickets.uy/evento/Wet--Wild--Aqua-Park-en-COLONIA/26627/",
+        "imagen": "https://files.redtickets.uy/imagenes/832d13cd-7ff4-449f-bcd5-77a532052af5_Event_26627.jpg",
+        "origen": "RedTickets",
+        "categoria": "Turismo",
+        "lugar_detallado": "Playa El Alamo",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Visitas guiadas al Palacio Salvo - ENERO -",
+        "fecha": "30/01 15:00h PORTUGUES & 5 más",
+        "url": "https://redtickets.uy/evento/Visitas-guiadas-al-Palacio-Salvo--ENERO-/26462/",
+        "imagen": "https://files.redtickets.uy/imagenes/b8fdceec-2a9f-499f-9578-38bf09de4d3f_Event_0.jpg",
+        "origen": "RedTickets",
+        "categoria": "Turismo",
+        "lugar_detallado": "Palacio Salvo",
         "descripcion_completa": ""
     },
     {
@@ -2771,7 +2891,7 @@
     },
     {
         "titulo": "Visitas guiadas al Palacio Salvo - FEBRERO -",
-        "fecha": "02/02 11:30h INGLÉS & 58 más",
+        "fecha": "02/02 11:30h INGLÉS & 72 más",
         "url": "https://redtickets.uy/evento/Visitas-guiadas-al-Palacio-Salvo--FEBRERO-/26907/",
         "imagen": "https://files.redtickets.uy/imagenes/c871fe0a-5aad-4e4e-804f-26026105a020_Event_0.jpg",
         "origen": "RedTickets",
@@ -2840,56 +2960,6 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "Partidas Grupales en POLO 33 Paintball",
-        "fecha": "Sábados y Domingos: 10:00, 12:00, 14:00 y 16:00 hs",
-        "url": "https://redtickets.uy/evento/Partidas-Grupales-en-POLO-33-Paintball/23983/",
-        "imagen": "https://files.redtickets.uy/imagenes/4c58a151-70b2-4ac2-bbdc-2f14f7ff4f6c_Event_23983.jpg",
-        "origen": "RedTickets",
-        "categoria": "Especiales",
-        "lugar_detallado": "Polo 33 Paintball",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "Nimbus Parque Aventura",
-        "fecha": "Sábados y Domingos | De 14:00 a 22:00",
-        "url": "https://redtickets.uy/evento/Nimbus-Parque-Aventura/24386/",
-        "imagen": "https://files.redtickets.uy/imagenes/92f3b8b6-9605-4152-b6e9-abaebd264069_Event_24386.jpg",
-        "origen": "RedTickets",
-        "categoria": "Especiales",
-        "lugar_detallado": "Centro de Aviación Civil de Florida",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "SALTO EN BUNGEE JUMPING | + Fotos y Videos",
-        "fecha": "Todos los días del año | 11:00 a 18:00",
-        "url": "https://redtickets.uy/evento/SALTO-EN-BUNGEE-JUMPING----Fotos-y-Videos/24927/",
-        "imagen": "https://files.redtickets.uy/imagenes/2f8ec4d1-966e-405e-8e9e-2e68db819270_Event_24927.jpg",
-        "origen": "RedTickets",
-        "categoria": "Especiales",
-        "lugar_detallado": "Cerro San Antonio",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "INDOOR PARK -  Tres Cruces",
-        "fecha": "Lunes a Jueves - 13 a 21hs & 2 más",
-        "url": "https://redtickets.uy/evento/INDOOR-PARK---Tres-Cruces/25642/",
-        "imagen": "https://files.redtickets.uy/imagenes/40628f58-7a1b-43eb-96c3-f58011585966_Event_25642.jpg",
-        "origen": "RedTickets",
-        "categoria": "Especiales",
-        "lugar_detallado": "Tres Cruces Shopping",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "Atlantico Terrazas -  Trampoline Park",
-        "fecha": "Lunes a Viernes - 10 a 22hs & 1 más",
-        "url": "https://redtickets.uy/evento/Atlantico-Terrazas---Trampoline-Park/25644/",
-        "imagen": "https://files.redtickets.uy/imagenes/1366b9df-76a6-44fe-8380-33b293ac4883_Event_25644.jpg",
-        "origen": "RedTickets",
-        "categoria": "Especiales",
-        "lugar_detallado": "Atlántico Shopping",
-        "descripcion_completa": ""
-    },
-    {
         "titulo": "Noche de amigas",
         "fecha": "Todo el año (check in 15hs - check out 12hs)",
         "url": "https://redtickets.uy/evento/Noche-de-amigas/18304/",
@@ -2940,6 +3010,46 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "Nimbus Parque Aventura",
+        "fecha": "Sábados y Domingos | De 14:00 a 22:00",
+        "url": "https://redtickets.uy/evento/Nimbus-Parque-Aventura/24386/",
+        "imagen": "https://files.redtickets.uy/imagenes/92f3b8b6-9605-4152-b6e9-abaebd264069_Event_24386.jpg",
+        "origen": "RedTickets",
+        "categoria": "Especiales",
+        "lugar_detallado": "Centro de Aviación Civil de Florida",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "SALTO EN BUNGEE JUMPING | + Fotos y Videos",
+        "fecha": "Todos los días del año | 11:00 a 18:00",
+        "url": "https://redtickets.uy/evento/SALTO-EN-BUNGEE-JUMPING----Fotos-y-Videos/24927/",
+        "imagen": "https://files.redtickets.uy/imagenes/2f8ec4d1-966e-405e-8e9e-2e68db819270_Event_24927.jpg",
+        "origen": "RedTickets",
+        "categoria": "Especiales",
+        "lugar_detallado": "Cerro San Antonio",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "INDOOR PARK -  Tres Cruces",
+        "fecha": "Lunes a Jueves - 13 a 21hs & 2 más",
+        "url": "https://redtickets.uy/evento/INDOOR-PARK---Tres-Cruces/25642/",
+        "imagen": "https://files.redtickets.uy/imagenes/40628f58-7a1b-43eb-96c3-f58011585966_Event_25642.jpg",
+        "origen": "RedTickets",
+        "categoria": "Especiales",
+        "lugar_detallado": "Tres Cruces Shopping",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Atlantico Terrazas -  Trampoline Park",
+        "fecha": "Lunes a Viernes - 10 a 22hs & 1 más",
+        "url": "https://redtickets.uy/evento/Atlantico-Terrazas---Trampoline-Park/25644/",
+        "imagen": "https://files.redtickets.uy/imagenes/1366b9df-76a6-44fe-8380-33b293ac4883_Event_25644.jpg",
+        "origen": "RedTickets",
+        "categoria": "Especiales",
+        "lugar_detallado": "Atlántico Shopping",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "AVENTURAS PRIVADAS EN URUGUAY – MVD / MALDONADO",
         "fecha": "TODOS LOS DÍAS",
         "url": "https://redtickets.uy/evento/AVENTURAS-PRIVADAS-EN-URUGUAY--MVD--MALDONADO/25957/",
@@ -2947,16 +3057,6 @@
         "origen": "RedTickets",
         "categoria": "Especiales",
         "lugar_detallado": "Pueblo Eden",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "Colaborá con el Club Atlético Atenas",
-        "fecha": "Grabá tu nombre en el Antonio María Borderes",
-        "url": "https://redtickets.uy/evento/Colabora-con-el-Club-Atletico-Atenas/26051/",
-        "imagen": "https://files.redtickets.uy/imagenes/8a5de055-3f04-4aa1-a96e-64fa90be5b95_Event_26051.jpg",
-        "origen": "RedTickets",
-        "categoria": "Especiales",
-        "lugar_detallado": "Club Atlético Atenas",
         "descripcion_completa": ""
     },
     {
@@ -2970,13 +3070,23 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "CLASES DE DANZA AL AIRE LIBRE PASEO DUPRE – TEATRO UAMA CARMELO",
-        "fecha": "Miércoles 28 de Enero & 9 más",
-        "url": "https://redtickets.uy/evento/CLASES-DE-DANZA-AL-AIRE-LIBRE-PASEO-DUPRE--TEATRO-UAMA-CARMELO/26326/",
-        "imagen": "https://files.redtickets.uy/imagenes/de404b27-6ce0-453c-946a-3d3381640cdf_Event_26326.jpg",
+        "titulo": "Colaborá con el Club Atlético Atenas",
+        "fecha": "Grabá tu nombre en el Antonio María Borderes",
+        "url": "https://redtickets.uy/evento/Colabora-con-el-Club-Atletico-Atenas/26051/",
+        "imagen": "https://files.redtickets.uy/imagenes/8a5de055-3f04-4aa1-a96e-64fa90be5b95_Event_26051.jpg",
         "origen": "RedTickets",
         "categoria": "Especiales",
-        "lugar_detallado": "Cine Teatro Uamá",
+        "lugar_detallado": "Club Atlético Atenas",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Partidas Grupales en POLO 33 Paintball",
+        "fecha": "Sábados y Domingos: 10:00, 12:00, 14:00 y 16:00 hs",
+        "url": "https://redtickets.uy/evento/Partidas-Grupales-en-POLO-33-Paintball/23983/",
+        "imagen": "https://files.redtickets.uy/imagenes/4c58a151-70b2-4ac2-bbdc-2f14f7ff4f6c_Event_23983.jpg",
+        "origen": "RedTickets",
+        "categoria": "Especiales",
+        "lugar_detallado": "Polo 33 Paintball",
         "descripcion_completa": ""
     },
     {
@@ -3030,6 +3140,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "CLASES DE DANZA AL AIRE LIBRE PASEO DUPRE – TEATRO UAMA CARMELO",
+        "fecha": "Miércoles 4 de Febrero & 7 más",
+        "url": "https://redtickets.uy/evento/CLASES-DE-DANZA-AL-AIRE-LIBRE-PASEO-DUPRE--TEATRO-UAMA-CARMELO/26326/",
+        "imagen": "https://files.redtickets.uy/imagenes/de404b27-6ce0-453c-946a-3d3381640cdf_Event_26326.jpg",
+        "origen": "RedTickets",
+        "categoria": "Especiales",
+        "lugar_detallado": "Cine Teatro Uamá",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "Escuela Anual - Fundación Real Madrid",
         "fecha": "Escuela Anual",
         "url": "https://redtickets.uy/evento/Escuela-Anual--Fundacion-Real-Madrid/7706/",
@@ -3077,6 +3197,16 @@
         "origen": "RedTickets",
         "categoria": "Especiales",
         "lugar_detallado": "Estacionamiento del Estadio Charrúa",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "MEDITACIÓN con música en vivo - 7 de Febrero",
+        "fecha": "Sábado 7 de Febrero",
+        "url": "https://redtickets.uy/evento/MEDITACION-con-musica-en-vivo--7-de-Febrero/26871/",
+        "imagen": "https://files.redtickets.uy/imagenes/ab89ed45-1332-4baa-83be-8f8689463fb6_Event_26871.jpg",
+        "origen": "RedTickets",
+        "categoria": "Especiales",
+        "lugar_detallado": "Las Musas Jose Ignacio",
         "descripcion_completa": ""
     },
     {
@@ -3130,16 +3260,6 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "Atrevi2 Vuelve con todo",
-        "fecha": "ATREVI2 VULVEN MAS QUE RENOVADOS",
-        "url": "https://redtickets.uy/evento/Atrevi2-Vuelve-con-todo/26566/",
-        "imagen": "https://files.redtickets.uy/imagenes/7537cf6e-2f17-4b05-a887-15b8e68728b7_Event_26566.jpg",
-        "origen": "RedTickets",
-        "categoria": "Especiales",
-        "lugar_detallado": "Soriano 1203",
-        "descripcion_completa": ""
-    },
-    {
         "titulo": "Bhehuman Longevity Summit",
         "fecha": "21 de febrero | De 8:30 a  20hs",
         "url": "https://redtickets.uy/evento/Bhehuman-Longevity-Summit/26510/",
@@ -3180,6 +3300,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "Voces Anónimas | Silent Horror Tour: Piriapolis - 28 de Febrero",
+        "fecha": "Sábado 28 de Febrero & 1 más",
+        "url": "https://redtickets.uy/evento/Voces-Anonimas--Silent-Horror-Tour-Piriapolis--28-de-Febrero/27030/",
+        "imagen": "https://files.redtickets.uy/imagenes/8f54fb7f-736d-4499-a699-88f959c17eec_Event_27030.jpg",
+        "origen": "RedTickets",
+        "categoria": "Especiales",
+        "lugar_detallado": "Rambla de Piriápolis frente al Hotel Argentino",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "5 Llaves Tántricas",
         "fecha": "Sábado 7 de Marzo",
         "url": "https://redtickets.uy/evento/5-Llaves-Tantricas/26484/",
@@ -3200,6 +3330,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "Voces Anónimas | Silent Horror Tour: Colonia - 7 de Marzo",
+        "fecha": "Sábado 7 de Marzo & 1 más",
+        "url": "https://redtickets.uy/evento/Voces-Anonimas--Silent-Horror-Tour-Colonia--7-de-Marzo/27021/",
+        "imagen": "https://files.redtickets.uy/imagenes/1f3a3cbb-b0ad-4718-8e2e-abdd2483be65_Event_27021.jpg",
+        "origen": "RedTickets",
+        "categoria": "Especiales",
+        "lugar_detallado": "Centro Cultural de AFE",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "ICE CHALLENGE MALDONADO - ESCUELA PÚBLICA 21",
         "fecha": "Sábado 14 de Marzo",
         "url": "https://redtickets.uy/evento/ICE-CHALLENGE-MALDONADO--ESCUELA-PUBLICA-21/26899/",
@@ -3217,6 +3357,36 @@
         "origen": "RedTickets",
         "categoria": "Especiales",
         "lugar_detallado": "Sala del Museo del Carnaval",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "FutVoltUy",
+        "fecha": "Lunes a Jueves & 1 más",
+        "url": "https://redtickets.uy/evento/FutVoltUy/20317/",
+        "imagen": "https://files.redtickets.uy/imagenes/cac473a2-aad2-4c82-907b-d13d796570bd_Event_20317.jpg",
+        "origen": "RedTickets",
+        "categoria": "Deportes",
+        "lugar_detallado": "Futvolt",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "ATLÁNTICO TERRAZAS - Canchas",
+        "fecha": "PAGA LA RESERVA DE TU CANCHA 1 - TODOS LOS DIAS DE 8:00 a 23:00 & 2 más",
+        "url": "https://redtickets.uy/evento/ATLANTICO-TERRAZAS--Canchas/20801/",
+        "imagen": "https://files.redtickets.uy/imagenes/55d14726-a179-4b53-8491-6b8ba0f68949_Event_20801.jpg",
+        "origen": "RedTickets",
+        "categoria": "Deportes",
+        "lugar_detallado": "Atlántico Shopping",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "CERRO LARGO x THE LA PLANTA - Edición Especial",
+        "fecha": "Cerro Largo X The La Planta",
+        "url": "https://redtickets.uy/evento/CERRO-LARGO-x-THE-LA-PLANTA--Edicion-Especial/22070/",
+        "imagen": "https://files.redtickets.uy/imagenes/c52c8202-6c3e-4cca-abe3-8e90ac4ccadb_Event_22070.jpg",
+        "origen": "RedTickets",
+        "categoria": "Deportes",
+        "lugar_detallado": "Cerro Largo",
         "descripcion_completa": ""
     },
     {
@@ -3300,33 +3470,13 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "FutVoltUy",
-        "fecha": "Lunes a Jueves & 1 más",
-        "url": "https://redtickets.uy/evento/FutVoltUy/20317/",
-        "imagen": "https://files.redtickets.uy/imagenes/cac473a2-aad2-4c82-907b-d13d796570bd_Event_20317.jpg",
+        "titulo": "CELTA ACADEMY - Atlántida 2026",
+        "fecha": "Desde 26/01 hasta 30/01",
+        "url": "https://redtickets.uy/evento/CELTA-ACADEMY--Atlantida-2026/25052/",
+        "imagen": "https://files.redtickets.uy/imagenes/bfec6914-568f-4465-b3c4-58190e97357e_Event_25052.jpg",
         "origen": "RedTickets",
         "categoria": "Deportes",
-        "lugar_detallado": "Futvolt",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "ATLÁNTICO TERRAZAS - Canchas",
-        "fecha": "PAGA LA RESERVA DE TU CANCHA 1 - TODOS LOS DIAS DE 8:00 a 23:00 & 2 más",
-        "url": "https://redtickets.uy/evento/ATLANTICO-TERRAZAS--Canchas/20801/",
-        "imagen": "https://files.redtickets.uy/imagenes/55d14726-a179-4b53-8491-6b8ba0f68949_Event_20801.jpg",
-        "origen": "RedTickets",
-        "categoria": "Deportes",
-        "lugar_detallado": "Atlántico Shopping",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "CERRO LARGO x THE LA PLANTA - Edición Especial",
-        "fecha": "Cerro Largo X The La Planta",
-        "url": "https://redtickets.uy/evento/CERRO-LARGO-x-THE-LA-PLANTA--Edicion-Especial/22070/",
-        "imagen": "https://files.redtickets.uy/imagenes/c52c8202-6c3e-4cca-abe3-8e90ac4ccadb_Event_22070.jpg",
-        "origen": "RedTickets",
-        "categoria": "Deportes",
-        "lugar_detallado": "Cerro Largo",
+        "lugar_detallado": "LIFA Atlántida Country Club",
         "descripcion_completa": ""
     },
     {
@@ -3350,6 +3500,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "Maroñas | 31 de Enero 2026",
+        "fecha": "Sábado 31 de Enero",
+        "url": "https://redtickets.uy/evento/Maronas--31-de-Enero-2026/27060/",
+        "imagen": "https://files.redtickets.uy/imagenes/1e494d88-5889-4ea5-99be-bd5a87f79143_Event_27060.jpg",
+        "origen": "RedTickets",
+        "categoria": "Deportes",
+        "lugar_detallado": "Hipódromo Nacional de Maroñas",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "Travesía Interplaya Fray Bentos - Las Cañas | Edición 36°",
         "fecha": "Sábado 31 de Enero",
         "url": "https://redtickets.uy/evento/Travesia-Interplaya-Fray-Bentos--Las-Canas--Edicion-36/26475/",
@@ -3357,16 +3517,6 @@
         "origen": "RedTickets",
         "categoria": "Deportes",
         "lugar_detallado": "Polideportivo Juan Bautista Tiscornia",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "NIGHT TRAIL",
-        "fecha": "Inscripción - 31 de Enero – Balneario Boca de Cufre & 1 más",
-        "url": "https://redtickets.uy/evento/NIGHT-TRAIL/26062/",
-        "imagen": "https://files.redtickets.uy/imagenes/8e4b1d2a-2b11-47bd-8909-6362deb8d836_Event_26062.jpg",
-        "origen": "RedTickets",
-        "categoria": "Deportes",
-        "lugar_detallado": "Balneario Boca de Cufré",
         "descripcion_completa": ""
     },
     {
@@ -3390,6 +3540,26 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "Maroñas | 01 de Febrero 2026",
+        "fecha": "Domingo 1 de Febrero",
+        "url": "https://redtickets.uy/evento/Maronas--01-de-Febrero-2026/27061/",
+        "imagen": "https://files.redtickets.uy/imagenes/254e49fc-710b-4c75-a1e2-087f81543217_Event_27061.jpg",
+        "origen": "RedTickets",
+        "categoria": "Deportes",
+        "lugar_detallado": "Hipódromo Nacional de Maroñas",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "CELTA ACADEMY - Fray Bentos 2026",
+        "fecha": "Desde 02/02 hasta 05/02",
+        "url": "https://redtickets.uy/evento/CELTA-ACADEMY--Fray-Bentos-2026/25841/",
+        "imagen": "https://files.redtickets.uy/imagenes/0e0f8bcf-1ff3-46cb-8ddc-fce783308aa6_Event_25841.jpg",
+        "origen": "RedTickets",
+        "categoria": "Deportes",
+        "lugar_detallado": "Estadio Municipal Parque Liebig's",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "PUNTA SEVEN 2026",
         "fecha": "Sábado 7 de Febrero",
         "url": "https://redtickets.uy/evento/PUNTA-SEVEN-2026/23839/",
@@ -3407,6 +3577,16 @@
         "origen": "RedTickets",
         "categoria": "Deportes",
         "lugar_detallado": "Punta del Este",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "GRAN PREMIO GENERAL ARTIGAS ¡El Ramírez va por más!",
+        "fecha": "Domingo 8 de Febrero",
+        "url": "https://redtickets.uy/evento/GRAN-PREMIO-GENERAL-ARTIGAS-El-Ramirez-va-por-mas/26989/",
+        "imagen": "https://files.redtickets.uy/imagenes/e925c798-ecf9-4bfd-b4fa-2a67b2048411_Event_26989.jpg",
+        "origen": "RedTickets",
+        "categoria": "Deportes",
+        "lugar_detallado": "Hipódromo Nacional de Maroñas",
         "descripcion_completa": ""
     },
     {
@@ -3460,6 +3640,26 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "Vibra Vida",
+        "fecha": "Martes 24 de Febrero",
+        "url": "https://redtickets.uy/evento/Vibra-Vida/27051/",
+        "imagen": "https://files.redtickets.uy/imagenes/eb6dd213-d525-47a4-a7c0-217a814723a0_Event_27051.jpg",
+        "origen": "RedTickets",
+        "categoria": "Deportes",
+        "lugar_detallado": "Rambla Presidente Wilson & Bulevar General Artigas",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "NIGHT TRAIL",
+        "fecha": "28 de Febrero – Balneario Kiyu",
+        "url": "https://redtickets.uy/evento/NIGHT-TRAIL/26062/",
+        "imagen": "https://files.redtickets.uy/imagenes/8e4b1d2a-2b11-47bd-8909-6362deb8d836_Event_26062.jpg",
+        "origen": "RedTickets",
+        "categoria": "Deportes",
+        "lugar_detallado": "Balneario Boca de Cufré",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "BEACH RUN MONTEVIDEO 2026",
         "fecha": "Sábado 14 de Marzo",
         "url": "https://redtickets.uy/evento/BEACH-RUN-MONTEVIDEO-2026/26843/",
@@ -3510,40 +3710,20 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "Meia Maratona Internacional Colônia do Sacramento 21K",
+        "fecha": "Domingo 28 de Junio",
+        "url": "https://redtickets.uy/evento/Meia-Maratona-Internacional-Colnia-do-Sacramento-21K/26650/",
+        "imagen": "https://files.redtickets.uy/imagenes/9fc0014b-1a75-4b2b-997b-062a4e91f2c1_Event_26650.jpg",
+        "origen": "RedTickets",
+        "categoria": "Deportes",
+        "lugar_detallado": "Frente Complejo Plaza de Toros",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "SOHO | ACCESO 2 PISTAS TODOS LOS DIAS - Enero 2026",
         "fecha": "Todos los días de Enero",
         "url": "https://redtickets.uy/evento/SOHO--ACCESO-2-PISTAS-TODOS-LOS-DIAS--Enero-2026/26269/",
         "imagen": "https://files.redtickets.uy/imagenes/1d9b6746-c3f8-4a69-a708-16c2ff294194_Event_26269.jpg",
-        "origen": "RedTickets",
-        "categoria": "Fiestas",
-        "lugar_detallado": "Soho",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "MITIC | SOHO | 28 de Enero",
-        "fecha": "Miércoles 28 de Enero",
-        "url": "https://redtickets.uy/evento/MITIC--SOHO--28-de-Enero/26998/",
-        "imagen": "https://files.redtickets.uy/imagenes/d9aa8711-c731-4ea7-8add-1bfd9b27afa3_Event_26998.jpg",
-        "origen": "RedTickets",
-        "categoria": "Fiestas",
-        "lugar_detallado": "Soho",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "SOHO | SUMMER SESSIONS | 31 de Enero",
-        "fecha": "Miércoles 28 de Enero",
-        "url": "https://redtickets.uy/evento/SOHO--SUMMER-SESSIONS--31-de-Enero/27001/",
-        "imagen": "https://files.redtickets.uy/imagenes/d5ed588b-8a27-4caf-9239-d194195fb04a_Event_27001.jpg",
-        "origen": "RedTickets",
-        "categoria": "Fiestas",
-        "lugar_detallado": "Soho",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "GIPSY LIFE | SOHO | 29 de Enero",
-        "fecha": "Jueves 29 de Enero",
-        "url": "https://redtickets.uy/evento/GIPSY-LIFE--SOHO--29-de-Enero/26999/",
-        "imagen": "https://files.redtickets.uy/imagenes/4a91363d-abcc-4b27-bf8a-0d9de0d6f072_Event_26999.jpg",
         "origen": "RedTickets",
         "categoria": "Fiestas",
         "lugar_detallado": "Soho",
@@ -3600,6 +3780,26 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "GROOVE MUSIC CLUB HOUSE",
+        "fecha": "Sábado 31 de Enero",
+        "url": "https://redtickets.uy/evento/GROOVE-MUSIC-CLUB-HOUSE/27018/",
+        "imagen": "https://files.redtickets.uy/imagenes/3867094c-7a4e-4c62-ac66-f7437f8b9ecd_Event_27018.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "El Pony Pisador",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "NOCHE LATINA | SÁBADO 31",
+        "fecha": "Sábado 31 de Enero",
+        "url": "https://redtickets.uy/evento/NOCHE-LATINA--SABADO-31/27050/",
+        "imagen": "https://files.redtickets.uy/imagenes/e0941791-f663-4ef2-929b-86559cc24b09_Event_27050.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "Soriano 840",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "Enzo y La Sub21 en vivo (La Rinconada)",
         "fecha": "Sábado 31 de Enero",
         "url": "https://redtickets.uy/evento/Enzo-y-La-Sub21-en-vivo-La-Rinconada/26902/",
@@ -3630,6 +3830,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "APERTURA TEMPORADA 2026 . CARNAVAL. LA BAMBOLA",
+        "fecha": "Sábado 31 de Enero",
+        "url": "https://redtickets.uy/evento/APERTURA-TEMPORADA-2026--CARNAVAL-LA-BAMBOLA/27012/",
+        "imagen": "https://files.redtickets.uy/imagenes/8d2cdb32-008f-4d92-9dba-9744a4d12375_Event_0.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "La Casa Verde",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "El Club de El Prado | Una Noche de Verano",
         "fecha": "Jueves 5 de Febrero",
         "url": "https://redtickets.uy/evento/El-Club-de-El-Prado--Una-Noche-de-Verano/26922/",
@@ -3640,10 +3850,20 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "LA CHINA INAUGURACIÓN 10MA TEMPORADA - 06.02",
+        "titulo": "5 Ritmos en Las Musas",
         "fecha": "Viernes 6 de Febrero",
-        "url": "https://redtickets.uy/evento/LA-CHINA-INAUGURACION-10MA-TEMPORADA--0602/26857/",
-        "imagen": "https://files.redtickets.uy/imagenes/4b518ecd-333a-47c5-8465-bf6acf4f94af_Event_26857.jpg",
+        "url": "https://redtickets.uy/evento/5-Ritmos-en-Las-Musas/26471/",
+        "imagen": "https://files.redtickets.uy/imagenes/43c76d61-c801-4de0-bc2f-d905c3606b77_Event_26471.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "Las Musas Jose Ignacio",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "LA CHINA - INAUGURACIÓN 10MA TEMPORADA",
+        "fecha": "Viernes 6 de Febrero",
+        "url": "https://redtickets.uy/evento/LA-CHINA--INAUGURACION-10MA-TEMPORADA/26857/",
+        "imagen": "https://files.redtickets.uy/imagenes/b8c4e613-d9d3-4058-9518-d38ed7e8e4db_Event_26857.jpg",
         "origen": "RedTickets",
         "categoria": "Fiestas",
         "lugar_detallado": "Montevideo Music Box",
@@ -3660,6 +3880,16 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "L Gante   (La Rinconada)",
+        "fecha": "Viernes 6 de Febrero",
+        "url": "https://redtickets.uy/evento/L-Gante---La-Rinconada/26997/",
+        "imagen": "https://files.redtickets.uy/imagenes/2ca79c83-c466-4314-b53b-f44cb7f413fb_Event_26997.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "La Rinconada",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "Ecko Live Show by Ghetto Tickets",
         "fecha": "Sábado 7 de Febrero",
         "url": "https://redtickets.uy/evento/Ecko-Live-Show-by-Ghetto-Tickets/26618/",
@@ -3667,6 +3897,26 @@
         "origen": "RedTickets",
         "categoria": "Fiestas",
         "lugar_detallado": "Kibón Avanza",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "MADNESS - Opening Season 26'.",
+        "fecha": "Sábado 7 de Febrero",
+        "url": "https://redtickets.uy/evento/MADNESS--Opening-Season-26/26885/",
+        "imagen": "https://files.redtickets.uy/imagenes/b95b43d9-b2ed-4929-9db6-4252814080f0_Event_26885.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "Montevideo Music Box",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Roze en vivo !  (La Rinconada)",
+        "fecha": "Sábado 7 de Febrero",
+        "url": "https://redtickets.uy/evento/Roze-en-vivo---La-Rinconada/26920/",
+        "imagen": "https://files.redtickets.uy/imagenes/7773204f-382b-45c6-af5f-19d8bd338e0b_Event_26920.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "La Rinconada",
         "descripcion_completa": ""
     },
     {
@@ -3690,23 +3940,13 @@
         "descripcion_completa": ""
     },
     {
-        "titulo": "Roze en vivo !  (La Rinconada)",
+        "titulo": "SONORA D'IRSE en El Pony Pisador",
         "fecha": "Sábado 7 de Febrero",
-        "url": "https://redtickets.uy/evento/Roze-en-vivo---La-Rinconada/26920/",
-        "imagen": "https://files.redtickets.uy/imagenes/7773204f-382b-45c6-af5f-19d8bd338e0b_Event_26920.jpg",
+        "url": "https://redtickets.uy/evento/SONORA-DIRSE-en-El-Pony-Pisador/27020/",
+        "imagen": "https://files.redtickets.uy/imagenes/e3acc6bc-abc0-4cdb-98ec-c56b3e9180b0_Event_27020.jpg",
         "origen": "RedTickets",
         "categoria": "Fiestas",
-        "lugar_detallado": "La Rinconada",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "MADNESS - Opening Season 26'.",
-        "fecha": "Sábado 7 de Febrero",
-        "url": "https://redtickets.uy/evento/MADNESS--Opening-Season-26/26885/",
-        "imagen": "https://files.redtickets.uy/imagenes/b95b43d9-b2ed-4929-9db6-4252814080f0_Event_26885.jpg",
-        "origen": "RedTickets",
-        "categoria": "Fiestas",
-        "lugar_detallado": "Montevideo Music Box",
+        "lugar_detallado": "El Pony Pisador",
         "descripcion_completa": ""
     },
     {
@@ -3727,6 +3967,16 @@
         "origen": "RedTickets",
         "categoria": "Fiestas",
         "lugar_detallado": "Don Quijote Salon De Fiestas Y Baile",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "OH | San Valentín",
+        "fecha": "Sábado 14 de Febrero",
+        "url": "https://redtickets.uy/evento/OH--San-Valentin/26986/",
+        "imagen": "https://files.redtickets.uy/imagenes/792ea090-d555-49fe-8e7f-1dcbf91c10b2_Event_26986.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "Parador Florida",
         "descripcion_completa": ""
     },
     {
@@ -3780,6 +4030,36 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "NO SEAS MALA 28.02 - CARNAVAL",
+        "fecha": "Sábado 28 de Febrero",
+        "url": "https://redtickets.uy/evento/NO-SEAS-MALA-2802--CARNAVAL/27023/",
+        "imagen": "https://files.redtickets.uy/imagenes/a673e5ff-ab6c-4171-b264-b609fa98b88a_Event_27023.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "Montevideo Music Box",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "VIP DERECHA NO SEAS MALA 28.02 - CARNAVAL",
+        "fecha": "Sábado 28 de Febrero",
+        "url": "https://redtickets.uy/evento/VIP-DERECHA-NO-SEAS-MALA-2802--CARNAVAL/27036/",
+        "imagen": "https://files.redtickets.uy/imagenes/6836eaba-0de3-4412-be65-0897d6894666_Event_0.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "Montevideo Music Box",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "MESAS NO SEAS MALA 28.02 - CARNAVAL",
+        "fecha": "Sábado 28 de Febrero",
+        "url": "https://redtickets.uy/evento/MESAS-NO-SEAS-MALA-2802--CARNAVAL/27037/",
+        "imagen": "https://files.redtickets.uy/imagenes/df129b05-c274-48f9-95f8-b1495fbe234d_Event_0.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "Montevideo Music Box",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "UPD IBO X CLARA 26”",
         "fecha": "Domingo 1 de Marzo",
         "url": "https://redtickets.uy/evento/UPD-IBO-X-CLARA-26/26715/",
@@ -3790,10 +4070,30 @@
         "descripcion_completa": ""
     },
     {
+        "titulo": "EL CLUB DE LA CUMBIA - MARZO",
+        "fecha": "Viernes 6 de Marzo & 1 más",
+        "url": "https://redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--MARZO/26985/",
+        "imagen": "https://files.redtickets.uy/imagenes/c80c21b8-dcd4-4744-8d75-d4129426e9db_Event_0.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "Sala del Museo del Carnaval",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "FORMATO EN SALA DEL MUSEO",
+        "fecha": "Viernes 20 de Marzo",
+        "url": "https://redtickets.uy/evento/FORMATO-EN-SALA-DEL-MUSEO/25784/",
+        "imagen": "https://files.redtickets.uy/imagenes/ba645494-7760-449e-acb5-5edff1fea77c_Event_25784.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "Sala del Museo del Carnaval",
+        "descripcion_completa": ""
+    },
+    {
         "titulo": "PAN-POT in Montevideo",
         "fecha": "Sábado 21 de Marzo",
         "url": "https://redtickets.uy/evento/PANPOT-in-Montevideo/26829/",
-        "imagen": "https://files.redtickets.uy/imagenes/9c5c8850-28f5-4f19-b161-204954ea56ce_Event_26829.jpg",
+        "imagen": "https://files.redtickets.uy/imagenes/870456d5-ff21-4b01-b740-d6c9cea3ce30_Event_26829.jpg",
         "origen": "RedTickets",
         "categoria": "Fiestas",
         "lugar_detallado": "HANGAR 33",
@@ -3804,6 +4104,16 @@
         "fecha": "Viernes 10 de Abril",
         "url": "https://redtickets.uy/evento/JUAN-FORMELL-Y-LOS-VAN-VAN/26213/",
         "imagen": "https://files.redtickets.uy/imagenes/c5f98500-0bae-4bc4-8b53-5f690edc0add_Event_26213.jpg",
+        "origen": "RedTickets",
+        "categoria": "Fiestas",
+        "lugar_detallado": "Complejo Sala Show",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "HOMENAJE BAILABLE",
+        "fecha": "Viernes 17 de Abril",
+        "url": "https://redtickets.uy/evento/HOMENAJE-BAILABLE/27049/",
+        "imagen": "https://files.redtickets.uy/imagenes/545315ba-77cc-4a9e-ae84-41ae4756a499_Event_27049.jpg",
         "origen": "RedTickets",
         "categoria": "Fiestas",
         "lugar_detallado": "Complejo Sala Show",
@@ -3851,7 +4161,7 @@
     },
     {
         "titulo": "Dino Aventura Punta del Este - ENERO (Segunda Quincena)",
-        "fecha": "Martes 27 de Enero & 65 más",
+        "fecha": "Viernes 30 de Enero & 25 más",
         "url": "https://redtickets.uy/evento/Dino-Aventura-Punta-del-Este--ENERO-Segunda-Quincena/26395/",
         "imagen": "https://files.redtickets.uy/imagenes/d449e183-c0d4-4395-94d8-b4c12c645782_Event_26395.jpg",
         "origen": "RedTickets",
@@ -3953,20 +4263,10 @@
         "titulo": "Un Mentes Expertas de Enrique Rojas",
         "fecha": "Miércoles 13 de Mayo",
         "url": "https://redtickets.uy/evento/Un-Mentes-Expertas-de-Enrique-Rojas/26794/",
-        "imagen": "https://files.redtickets.uy/imagenes/b80054ca-6caa-450d-8878-129c50e519fb_Event_26794.jpg",
+        "imagen": "https://files.redtickets.uy/imagenes/850fec18-3677-44a5-a221-b4f8e983933f_Event_26794.jpg",
         "origen": "RedTickets",
         "categoria": "Conferencias",
         "lugar_detallado": "Teatro Metro",
-        "descripcion_completa": ""
-    },
-    {
-        "titulo": "COMUNIDAD VOY",
-        "fecha": "SUSCRIBITE A LA COMUNIDAD VOY",
-        "url": "https://redtickets.uy/evento/COMUNIDAD-VOY/25329/",
-        "imagen": "https://files.redtickets.uy/imagenes/83e27f47-d00f-4b73-bff2-4d5a147d8b5b_Event_25329.jpg",
-        "origen": "RedTickets",
-        "categoria": "Afiliados",
-        "lugar_detallado": "Uruguay",
         "descripcion_completa": ""
     },
     {
@@ -3997,6 +4297,16 @@
         "origen": "RedTickets",
         "categoria": "Afiliados",
         "lugar_detallado": "12 de Febrero 267",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "COMUNIDAD VOY",
+        "fecha": "SUSCRIBITE A LA COMUNIDAD VOY",
+        "url": "https://redtickets.uy/evento/COMUNIDAD-VOY/25329/",
+        "imagen": "https://files.redtickets.uy/imagenes/83e27f47-d00f-4b73-bff2-4d5a147d8b5b_Event_25329.jpg",
+        "origen": "RedTickets",
+        "categoria": "Afiliados",
+        "lugar_detallado": "Uruguay",
         "descripcion_completa": ""
     },
     {
@@ -4127,6 +4437,26 @@
         "origen": "RedTickets",
         "categoria": "Cursos",
         "lugar_detallado": "Hotel Crystal Tower - Aquiles R. Lanza 1323",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Juventud VS Universidad Católica",
+        "fecha": "Jueves 5 de Febrero",
+        "url": "https://redtickets.uy/evento/Juventud-VS-Universidad-Catolica/27045/",
+        "imagen": "https://files.redtickets.uy/imagenes/4a2f72c1-5e4e-4fa7-bd79-2f7194653137_Event_27045.jpg",
+        "origen": "RedTickets",
+        "categoria": "Futbol",
+        "lugar_detallado": "Estadio Centenario",
+        "descripcion_completa": ""
+    },
+    {
+        "titulo": "Shaping the Future of Work",
+        "fecha": "Martes 17 de Marzo",
+        "url": "https://redtickets.uy/evento/Shaping-the-Future-of-Work/26976/",
+        "imagen": "https://files.redtickets.uy/imagenes/36285593-b4f1-47d7-bea3-60dbea8ecb1c_Event_26976.jpg",
+        "origen": "RedTickets",
+        "categoria": "Empresarial",
+        "lugar_detallado": "Radisson Victoria Plaza Hotel",
         "descripcion_completa": ""
     },
     {
